@@ -1,63 +1,81 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "items": [
     {
-      "title": "Rekeep–YouTrend: manutenzione urbana prioritaria per il 44% degli intervistati",
-      "company": "Rekeep",
-      "date": "2026-11-27",
-      "category": "Ultime 24 ore · Mercato (pubblicazione del 27 novembre, ora non accertata)",
-      "summary": "Greenreport pubblica i risultati dell'indagine presentata all'assemblea ANCI di Verona: il 44% indica la manutenzione tra le tre priorità comunali, contro il 39% per la sicurezza.",
-      "relevance": "Indicazione di domanda potenziale per manutenzione e facility management pubblico; non equivale a nuovi stanziamenti.",
+      "title": "Siracusa: interrogativi sulla futura gara di igiene urbana",
+      "company": "Comune di Siracusa / Tekra",
+      "date": "2026-11-28",
+      "category": "Ultime 24 ore · Appalti (ora di pubblicazione non accertata)",
+      "summary": "Secondo dichiarazioni dell'ex sindaco riportate da Webmarte, a sette mesi dalla scadenza del contratto non sarebbe ancora pubblicata la nuova gara. La dichiarazione non costituisce accertamento di irregolarità.",
+      "relevance": "Possibile futura opportunità commerciale; verificare gli atti comunali.",
       "sources": [
         {
-          "name": "Greenreport",
-          "url": "https://www.greenreport.it/news/approfondimenti/65185-ai-sindaci-i-cittadini-chiedono-piu-manutenzione-44-che-sicurezza-39"
+          "name": "Webmarte",
+          "url": "https://www.webmarte.tv/siracusa-lex-sindaco-garozzo-sulla-gestione-dei-rifiuti-fallimento-totale-dellamministrazione/"
+        }
+      ]
+    },
+    {
+      "title": "ASM Terni: accordo aziendale a tutela delle lavoratrici vittime di violenza",
+      "company": "ASM Terni",
+      "date": "2026-11-25",
+      "category": "Ultimi 7 giorni · Relazioni industriali",
+      "summary": "Accordo sottoscritto il 24 novembre, comunicato il 25: fino a 12 mesi di congedo retribuito, 36 mesi di aspettativa non retribuita, flessibilità oraria e misure di protezione nei settori elettrico, gas-acqua e ambiente.",
+      "relevance": "Riferimento per la contrattazione aziendale e il welfare.",
+      "sources": [
+        {
+          "name": "ASM Terni",
+          "url": "https://www.asmterni.it/comunicato-stampa-asm-01-10-2026-2/"
+        }
+      ]
+    },
+    {
+      "title": "Giarre: gara per trattamento dei rifiuti biodegradabili",
+      "company": "Comune di Giarre",
+      "date": "2026-11-25",
+      "category": "Ultimi 7 giorni · Bandi",
+      "summary": "Procedura aperta n. 71/2026, CIG BDEE33F92F, importo stimato 305.360 euro, durata sei mesi, scadenza 28 dicembre ore 12. Dati da repertorio ANAC; avviso primario non leggibile direttamente.",
+      "relevance": "Opportunità per gestori di impianti; non è un'aggiudicazione.",
+      "sources": [
+        {
+          "name": "ANAC",
+          "url": "https://pubblicitalegale.anticorruzione.it/bandi/b04c1df9-b710-4c5d-bb42-68bc67ebfd00"
         },
         {
-          "name": "Rekeep – programma ufficiale",
-          "url": "https://www.rekeep.com/assemblea-anci-2026"
+          "name": "AppaltiAperti",
+          "url": "https://appaltiaperti.it/gara/procedura-aperta-espletata-tramite-piattaforma-telematica-n-71-2026/"
         }
       ]
     },
     {
-      "title": "Ascit: avviso di sciopero generale del 4 dicembre",
-      "company": "Ascit Servizi Ambientali",
-      "date": "2026-11-27",
-      "category": "Ultime 24 ore · Relazioni industriali",
-      "summary": "Il Comune di Porcari pubblica alle 15:46 l'avviso di possibili disservizi in dodici comuni lucchesi per lo sciopero generale del 4 dicembre. Garantiti i servizi essenziali.",
-      "relevance": "Pianificazione delle prestazioni indispensabili; nessun dato di adesione ancora disponibile.",
-      "sources": [
-        {
-          "name": "Comune di Porcari",
-          "url": "https://comune.porcari.lu.it/novita/sciopero-generale-nazionale-di-venerdi-4-dicembre-2026-possibili-disagi-per-i-servizi-di-raccolta-rifiuti-e-igiene-ambientale-di-ascit/"
-        }
-      ]
-    },
-    {
-      "title": "Fossano: revisione delle frequenze di raccolta dal 2027",
-      "company": "Comune di Fossano",
+      "title": "Servizi Comunali: gara riservata alle cooperative sociali di tipo B",
+      "company": "Servizi Comunali S.p.A.",
       "date": "2026-11-26",
-      "category": "Ultimi 7 giorni · Organizzazione igiene urbana",
-      "summary": "Dal 1 gennaio 2027 nuovi orari di esposizione dei rifiuti e riduzione da due a un passaggio settimanale dell'indifferenziato nelle tre zone urbane.",
-      "relevance": "Possibile modifica dei fabbisogni operativi; effetti economici e occupazionali non documentati.",
+      "category": "Ultimi 7 giorni · Bandi",
+      "summary": "Lombardia: avviso TED 823047-2026 per servizi di igiene ambientale, valore stimato 8.227.248 euro, scadenza 28 dicembre ore 12. Dati da repertorio TED; accesso diretto al testo bloccato.",
+      "relevance": "Opportunità per cooperative sociali ammissibili; non è un'aggiudicazione.",
       "sources": [
         {
-          "name": "Comune di Fossano",
-          "url": "https://comune.fossano.cn.it/novita/novita-per-la-raccolta-rifiuti-porta-a-porta/"
+          "name": "TED",
+          "url": "https://ted.europa.eu/en/notice/-/detail/823047-2026"
+        },
+        {
+          "name": "Aperlena",
+          "url": "https://aperlena.com/en/t/italia-servizi-di-raccolta-di-rifiuti-solidi-urbani-affidamento-dei-servizi-di-igiene-ambientale-a-cooperative-socia-1ade686d6c"
         }
       ]
     },
     {
-      "title": "Zandobbio: avvio della raccolta puntuale con bidoncini",
-      "company": "Comune di Zandobbio",
-      "date": "2026-11-23",
-      "category": "Ultimi 7 giorni · Innovazione ambientale",
-      "summary": "Il Comune bergamasco annuncia il passaggio dalla raccolta con sacchi alla raccolta puntuale con bidoncini dal 3 dicembre 2026.",
-      "relevance": "Evoluzione del modello di raccolta; importi e affidatario non indicati nell'avviso.",
+      "title": "Poggibonsi: stato di agitazione nel cambio appalto pulizie",
+      "company": "Rekeep / Multiservice S.c.a.r.l.",
+      "date": "2026-11-06",
+      "category": "Ultimi 30 giorni · Approfondimento sindacale",
+      "summary": "Il 6 novembre Filcams, Fisascat e Uiltucs hanno annunciato lo stato di agitazione contestando l'applicazione dell'articolo 4 del CCNL Multiservizi nel passaggio da Rekeep a Multiservice. Secondo le sigle vi sarebbero un esubero e riduzioni di orario. Esito successivo non verificato.",
+      "relevance": "Dossier sulla clausola sociale e sul mantenimento delle ore; contestazioni attribuite ai sindacati.",
       "sources": [
         {
-          "name": "Comune di Zandobbio",
-          "url": "https://comune.zandobbio.bg.it/notizie/3687598/giovedi-26-novembre-ultimo-giorno-raccolta-sacchi"
+          "name": "CGIL Siena",
+          "url": "https://www.cgilsiena.org/2026/11/06/personale-appalto-pulizie-comune-di-poggibonsi-i-sindacati-proclamano-lo-stato-di-agitazione/"
         }
       ]
     }

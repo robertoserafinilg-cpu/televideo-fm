@@ -1,81 +1,45 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
     {
-      "title": "Siracusa: interrogativi sulla futura gara di igiene urbana",
-      "company": "Comune di Siracusa / Tekra",
-      "date": "2026-11-28",
-      "category": "Ultime 24 ore · Appalti (ora di pubblicazione non accertata)",
-      "summary": "Secondo dichiarazioni dell'ex sindaco riportate da Webmarte, a sette mesi dalla scadenza del contratto non sarebbe ancora pubblicata la nuova gara. La dichiarazione non costituisce accertamento di irregolarità.",
-      "relevance": "Possibile futura opportunità commerciale; verificare gli atti comunali.",
-      "sources": [
-        {
-          "name": "Webmarte",
-          "url": "https://www.webmarte.tv/siracusa-lex-sindaco-garozzo-sulla-gestione-dei-rifiuti-fallimento-totale-dellamministrazione/"
-        }
-      ]
-    },
-    {
-      "title": "ASM Terni: accordo aziendale a tutela delle lavoratrici vittime di violenza",
+      "title": "ASM Terni: riconosciuti 388 mila euro per servizi extra",
       "company": "ASM Terni",
-      "date": "2026-11-25",
-      "category": "Ultimi 7 giorni · Relazioni industriali",
-      "summary": "Accordo sottoscritto il 24 novembre, comunicato il 25: fino a 12 mesi di congedo retribuito, 36 mesi di aspettativa non retribuita, flessibilità oraria e misure di protezione nei settori elettrico, gas-acqua e ambiente.",
-      "relevance": "Riferimento per la contrattazione aziendale e il welfare.",
+      "date": "2026-11-23",
+      "category": "Ultimi 7 giorni · Gestione contrattuale",
+      "summary": "Il Comune di Terni ha approvato una variazione di bilancio di 388.382,53 euro per prestazioni complementari di igiene urbana svolte nel 2024-2025. Imponibile 318.346,34 euro; sconto contrattuale 0,81%. Oneri a carico del bilancio comunale.",
+      "relevance": "Importanza della contabilizzazione e valorizzazione delle prestazioni extra-canone.",
       "sources": [
         {
-          "name": "ASM Terni",
-          "url": "https://www.asmterni.it/comunicato-stampa-asm-01-10-2026-2/"
+          "name": "Comune di Terni",
+          "url": "https://www.comune.terni.it/index.php/novita/notizie/il-consiglio-approva-388-mila-euro-ad-asm-servizi-extra"
         }
       ]
     },
     {
-      "title": "Giarre: gara per trattamento dei rifiuti biodegradabili",
-      "company": "Comune di Giarre",
-      "date": "2026-11-25",
-      "category": "Ultimi 7 giorni · Bandi",
-      "summary": "Procedura aperta n. 71/2026, CIG BDEE33F92F, importo stimato 305.360 euro, durata sei mesi, scadenza 28 dicembre ore 12. Dati da repertorio ANAC; avviso primario non leggibile direttamente.",
-      "relevance": "Opportunità per gestori di impianti; non è un'aggiudicazione.",
+      "title": "Marano: osservazioni sulla sostenibilità dell'appalto rifiuti",
+      "company": "ISVEC / Ecologia e Servizi Italia",
+      "date": "2026-11-27",
+      "category": "Ultimi 7 giorni · Appalti",
+      "summary": "A Marano di Napoli l'ex assessore all'igiene urbana ha espresso perplessità sulla sostenibilità dell'offerta del raggruppamento aggiudicatario della gara dell'agosto 2025. Sono dichiarazioni riportate dalla stampa, non irregolarità accertate.",
+      "relevance": "Monitorare la congruità economica delle offerte ambientali.",
       "sources": [
         {
-          "name": "ANAC",
-          "url": "https://pubblicitalegale.anticorruzione.it/bandi/b04c1df9-b710-4c5d-bb42-68bc67ebfd00"
-        },
-        {
-          "name": "AppaltiAperti",
-          "url": "https://appaltiaperti.it/gara/procedura-aperta-espletata-tramite-piattaforma-telematica-n-71-2026/"
+          "name": "L'Altra Notizia",
+          "url": "https://www.altranotizia.com/marano-appalto-rifiuti-lex-assessore-albanese-solleva-interrogativi-e-chiede-risposte/"
         }
       ]
     },
     {
-      "title": "Servizi Comunali: gara riservata alle cooperative sociali di tipo B",
-      "company": "Servizi Comunali S.p.A.",
-      "date": "2026-11-26",
-      "category": "Ultimi 7 giorni · Bandi",
-      "summary": "Lombardia: avviso TED 823047-2026 per servizi di igiene ambientale, valore stimato 8.227.248 euro, scadenza 28 dicembre ore 12. Dati da repertorio TED; accesso diretto al testo bloccato.",
-      "relevance": "Opportunità per cooperative sociali ammissibili; non è un'aggiudicazione.",
+      "title": "Iren: risultati dei primi nove mesi 2026",
+      "company": "Gruppo Iren",
+      "date": "2026-11-11",
+      "category": "Ultimi 30 giorni · Approfondimento finanziario",
+      "summary": "Il gruppo comunica EBITDA di 1.027 milioni (+2,4%), utile netto di 222 milioni (+1,2%) e investimenti tecnici di 647 milioni (+5,5%). Dati consolidati, non della sola divisione ambiente.",
+      "relevance": "Capacità di investimento del gruppo multiutility; non è una notizia delle ultime 24 ore.",
       "sources": [
         {
-          "name": "TED",
-          "url": "https://ted.europa.eu/en/notice/-/detail/823047-2026"
-        },
-        {
-          "name": "Aperlena",
-          "url": "https://aperlena.com/en/t/italia-servizi-di-raccolta-di-rifiuti-solidi-urbani-affidamento-dei-servizi-di-igiene-ambientale-a-cooperative-socia-1ade686d6c"
-        }
-      ]
-    },
-    {
-      "title": "Poggibonsi: stato di agitazione nel cambio appalto pulizie",
-      "company": "Rekeep / Multiservice S.c.a.r.l.",
-      "date": "2026-11-06",
-      "category": "Ultimi 30 giorni · Approfondimento sindacale",
-      "summary": "Il 6 novembre Filcams, Fisascat e Uiltucs hanno annunciato lo stato di agitazione contestando l'applicazione dell'articolo 4 del CCNL Multiservizi nel passaggio da Rekeep a Multiservice. Secondo le sigle vi sarebbero un esubero e riduzioni di orario. Esito successivo non verificato.",
-      "relevance": "Dossier sulla clausola sociale e sul mantenimento delle ore; contestazioni attribuite ai sindacati.",
-      "sources": [
-        {
-          "name": "CGIL Siena",
-          "url": "https://www.cgilsiena.org/2026/11/06/personale-appalto-pulizie-comune-di-poggibonsi-i-sindacati-proclamano-lo-stato-di-agitazione/"
+          "name": "Iren",
+          "url": "https://www.gruppoiren.it/it/media/comunicati-stampa/2026/Iren-il-Consiglio-di-Amministrazione-approva-i-risultati-al-30-settembre-2026.html"
         }
       ]
     }

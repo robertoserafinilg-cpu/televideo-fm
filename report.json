@@ -1,45 +1,57 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "items": [
     {
-      "title": "ASM Terni: riconosciuti 388 mila euro per servizi extra",
-      "company": "ASM Terni",
-      "date": "2026-11-23",
-      "category": "Ultimi 7 giorni · Gestione contrattuale",
-      "summary": "Il Comune di Terni ha approvato una variazione di bilancio di 388.382,53 euro per prestazioni complementari di igiene urbana svolte nel 2024-2025. Imponibile 318.346,34 euro; sconto contrattuale 0,81%. Oneri a carico del bilancio comunale.",
-      "relevance": "Importanza della contabilizzazione e valorizzazione delle prestazioni extra-canone.",
+      "title": "Cambio appalto: nuove analisi delle sentenze 28751 e 28752",
+      "company": "Settore Multiservizi",
+      "date": "2026-11-09",
+      "category": "Ultimi 30 giorni · Approfondimento giurisprudenziale pubblicato il 30 novembre",
+      "summary": "Secondo GSA News e Federlazio, le pronunce del 9 novembre riguardano il mantenimento delle condizioni economiche e normative, incluso il livello, nei subentri a parità di termini, modalità e prestazioni ai sensi dell'art. 4 lett. a) del CCNL del 2011. Affrontano anche la regolarizzazione contributiva e la partecipazione dell'INPS al giudizio. Non sono nuove sentenze del 30 novembre.",
+      "relevance": "Verificare gli inquadramenti e il costo del personale nei cambi appalto; acquisire i testi ufficiali prima dell'applicazione ai singoli casi.",
       "sources": [
         {
-          "name": "Comune di Terni",
-          "url": "https://www.comune.terni.it/index.php/novita/notizie/il-consiglio-approva-388-mila-euro-ad-asm-servizi-extra"
+          "name": "GSA News",
+          "url": "https://www.gsanews.it/newsletter/cambio-dappalto-la-cassazione-rafforza-le-tutele/"
+        },
+        {
+          "name": "Federlazio",
+          "url": "https://www.federlazio.it/single-post/cassazione-civile-sentenza-n-28751-del-9-novembre-2026-appalto-cambio-di-appalto-tutela-dei"
         }
       ]
     },
     {
-      "title": "Marano: osservazioni sulla sostenibilità dell'appalto rifiuti",
-      "company": "ISVEC / Ecologia e Servizi Italia",
-      "date": "2026-11-27",
-      "category": "Ultimi 7 giorni · Appalti",
-      "summary": "A Marano di Napoli l'ex assessore all'igiene urbana ha espresso perplessità sulla sostenibilità dell'offerta del raggruppamento aggiudicatario della gara dell'agosto 2025. Sono dichiarazioni riportate dalla stampa, non irregolarità accertate.",
-      "relevance": "Monitorare la congruità economica delle offerte ambientali.",
+      "title": "Geofor: avviso per lo sciopero generale del 4 dicembre",
+      "company": "Geofor",
+      "date": "2026-11-30",
+      "category": "Ultime 24 ore · Relazioni industriali",
+      "summary": "I comuni di Capannoli e San Giuliano Terme pubblicano avvisi sui possibili disservizi nella raccolta per lo sciopero nazionale del 4 dicembre. Le raccolte non effettuate sono rinviate al turno ordinario successivo.",
+      "relevance": "Pianificazione della continuità operativa; non è una vertenza aziendale autonoma.",
       "sources": [
         {
-          "name": "L'Altra Notizia",
-          "url": "https://www.altranotizia.com/marano-appalto-rifiuti-lex-assessore-albanese-solleva-interrogativi-e-chiede-risposte/"
+          "name": "Comune di Capannoli",
+          "url": "https://www.comune.capannoli.pi.it/novita/servizi-ambientali-sciopero-generale-venerdi-4-dicembre-lintera-giornata"
+        },
+        {
+          "name": "Comune di San Giuliano Terme",
+          "url": "https://www.comune.sangiulianoterme.pi.it/novita/avviso-di-sciopero-da-geofor-venerdi-4-dicembre-2026"
         }
       ]
     },
     {
-      "title": "Iren: risultati dei primi nove mesi 2026",
-      "company": "Gruppo Iren",
-      "date": "2026-11-11",
-      "category": "Ultimi 30 giorni · Approfondimento finanziario",
-      "summary": "Il gruppo comunica EBITDA di 1.027 milioni (+2,4%), utile netto di 222 milioni (+1,2%) e investimenti tecnici di 647 milioni (+5,5%). Dati consolidati, non della sola divisione ambiente.",
-      "relevance": "Capacità di investimento del gruppo multiutility; non è una notizia delle ultime 24 ore.",
+      "title": "Contarina: prestazioni indispensabili durante lo sciopero del 4 dicembre",
+      "company": "Contarina",
+      "date": "2026-11-30",
+      "category": "Ultime 24 ore · Relazioni industriali",
+      "summary": "Il Comune di Asolo pubblica alle 08:41 del 30 novembre l'avviso relativo allo sciopero generale del 4 dicembre. Contarina conferma la raccolta per le utenze tutelate e il recupero nei successivi turni ordinari.",
+      "relevance": "Gestione delle prestazioni indispensabili e dei recuperi; non è una vertenza aziendale autonoma.",
       "sources": [
         {
-          "name": "Iren",
-          "url": "https://www.gruppoiren.it/it/media/comunicati-stampa/2026/Iren-il-Consiglio-di-Amministrazione-approva-i-risultati-al-30-settembre-2026.html"
+          "name": "Contarina",
+          "url": "https://contarina.it/news/389/sciopero-generale-venerdi-a-4-dicembre-2026"
+        },
+        {
+          "name": "Comune di Asolo",
+          "url": "https://www.comune.asolo.tv.it/Novita/Notizie/Contarina-SCIOPERO-GENERALE-VENERDI-4-DICEMBRE-2026"
         }
       ]
     }

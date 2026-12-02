@@ -1,57 +1,35 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
     {
-      "title": "Cambio appalto: nuove analisi delle sentenze 28751 e 28752",
-      "company": "Settore Multiservizi",
-      "date": "2026-11-09",
-      "category": "Ultimi 30 giorni · Approfondimento giurisprudenziale pubblicato il 30 novembre",
-      "summary": "Secondo GSA News e Federlazio, le pronunce del 9 novembre riguardano il mantenimento delle condizioni economiche e normative, incluso il livello, nei subentri a parità di termini, modalità e prestazioni ai sensi dell'art. 4 lett. a) del CCNL del 2011. Affrontano anche la regolarizzazione contributiva e la partecipazione dell'INPS al giudizio. Non sono nuove sentenze del 30 novembre.",
-      "relevance": "Verificare gli inquadramenti e il costo del personale nei cambi appalto; acquisire i testi ufficiali prima dell'applicazione ai singoli casi.",
+      "title": "Potenza: affidamento del trattamento dei rifiuti a Ecosistem",
+      "company": "Ecosistem S.r.l.",
+      "date": "2026-12-01",
+      "category": "Ultime 24 ore (data di pubblicazione, ora non disponibile) · Aggiudicazioni",
+      "summary": "Il repertorio El Vínculo riporta l'aggiudicazione del servizio di rimozione, trasporto e smaltimento a recupero dei rifiuti del centro comunale di Potenza per 512.511 euro, su un valore stimato di 632.526 euro, con tre offerte. CIG BCDE9C375B. Durata non verificata. L'avviso TED 830780-2026 non è direttamente leggibile; dati da fonte secondaria.",
+      "relevance": "Indicazione commerciale sul mercato del trattamento rifiuti in Basilicata; importi da riscontrare nell'atto ufficiale.",
       "sources": [
         {
-          "name": "GSA News",
-          "url": "https://www.gsanews.it/newsletter/cambio-dappalto-la-cassazione-rafforza-le-tutele/"
+          "name": "El Vínculo",
+          "url": "https://el-vinculo.com/it/gara/procedura-aperta-per-l-affidamento-del-servizio-di-rimozione-trasporto-e-smaltim-204967496"
         },
         {
-          "name": "Federlazio",
-          "url": "https://www.federlazio.it/single-post/cassazione-civile-sentenza-n-28751-del-9-novembre-2026-appalto-cambio-di-appalto-tutela-dei"
+          "name": "TED (avviso non direttamente consultabile)",
+          "url": "https://ted.europa.eu/en/notice/-/detail/830780-2026"
         }
       ]
     },
     {
-      "title": "Geofor: avviso per lo sciopero generale del 4 dicembre",
-      "company": "Geofor",
-      "date": "2026-11-30",
-      "category": "Ultime 24 ore · Relazioni industriali",
-      "summary": "I comuni di Capannoli e San Giuliano Terme pubblicano avvisi sui possibili disservizi nella raccolta per lo sciopero nazionale del 4 dicembre. Le raccolte non effettuate sono rinviate al turno ordinario successivo.",
-      "relevance": "Pianificazione della continuità operativa; non è una vertenza aziendale autonoma.",
+      "title": "Rosignano Marittimo: modifica della raccolta del vetro",
+      "company": "REA – Risorse Ambientali",
+      "date": "2026-12-01",
+      "category": "Ultimi 7 giorni · Organizzazione servizi ambientali",
+      "summary": "REA ha pubblicato il 30 novembre un avviso sulla modifica della raccolta del vetro a Rosignano Marittimo dal 1 dicembre. Importi e dettagli operativi non verificati.",
+      "relevance": "Da seguire per gli effetti sull'organizzazione dei percorsi di raccolta.",
       "sources": [
         {
-          "name": "Comune di Capannoli",
-          "url": "https://www.comune.capannoli.pi.it/novita/servizi-ambientali-sciopero-generale-venerdi-4-dicembre-lintera-giornata"
-        },
-        {
-          "name": "Comune di San Giuliano Terme",
-          "url": "https://www.comune.sangiulianoterme.pi.it/novita/avviso-di-sciopero-da-geofor-venerdi-4-dicembre-2026"
-        }
-      ]
-    },
-    {
-      "title": "Contarina: prestazioni indispensabili durante lo sciopero del 4 dicembre",
-      "company": "Contarina",
-      "date": "2026-11-30",
-      "category": "Ultime 24 ore · Relazioni industriali",
-      "summary": "Il Comune di Asolo pubblica alle 08:41 del 30 novembre l'avviso relativo allo sciopero generale del 4 dicembre. Contarina conferma la raccolta per le utenze tutelate e il recupero nei successivi turni ordinari.",
-      "relevance": "Gestione delle prestazioni indispensabili e dei recuperi; non è una vertenza aziendale autonoma.",
-      "sources": [
-        {
-          "name": "Contarina",
-          "url": "https://contarina.it/news/389/sciopero-generale-venerdi-a-4-dicembre-2026"
-        },
-        {
-          "name": "Comune di Asolo",
-          "url": "https://www.comune.asolo.tv.it/Novita/Notizie/Contarina-SCIOPERO-GENERALE-VENERDI-4-DICEMBRE-2026"
+          "name": "REA – sito aziendale",
+          "url": "https://www.reaspa.it/"
         }
       ]
     }

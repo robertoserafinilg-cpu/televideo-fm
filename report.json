@@ -1,35 +1,45 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "items": [
     {
-      "title": "Potenza: affidamento del trattamento dei rifiuti a Ecosistem",
-      "company": "Ecosistem S.r.l.",
-      "date": "2026-12-01",
-      "category": "Ultime 24 ore (data di pubblicazione, ora non disponibile) · Aggiudicazioni",
-      "summary": "Il repertorio El Vínculo riporta l'aggiudicazione del servizio di rimozione, trasporto e smaltimento a recupero dei rifiuti del centro comunale di Potenza per 512.511 euro, su un valore stimato di 632.526 euro, con tre offerte. CIG BCDE9C375B. Durata non verificata. L'avviso TED 830780-2026 non è direttamente leggibile; dati da fonte secondaria.",
-      "relevance": "Indicazione commerciale sul mercato del trattamento rifiuti in Basilicata; importi da riscontrare nell'atto ufficiale.",
+      "title": "San Carlo di Potenza: impegno alla stabilizzazione di 11 addetti alle pulizie",
+      "company": "CSL",
+      "date": "2026-12-02",
+      "category": "Ultime 24 ore (data di pubblicazione) · Relazioni industriali",
+      "summary": "Secondo Filcom Confsal Basilicata, il 2 dicembre è stato sottoscritto presso l'Ispettorato territoriale del lavoro di Potenza-Matera un verbale che prevede la trasformazione a tempo indeterminato di 11 contratti dal 1 gennaio 2027, a parità di mansioni. Il sindacato chiede inoltre un aumento delle ore. Verbale integrale non acquisito.",
+      "relevance": "Caso di stabilizzazione occupazionale nelle pulizie ospedaliere; da verificare l'attuazione e il monte ore.",
       "sources": [
         {
-          "name": "El Vínculo",
-          "url": "https://el-vinculo.com/it/gara/procedura-aperta-per-l-affidamento-del-servizio-di-rimozione-trasporto-e-smaltim-204967496"
-        },
-        {
-          "name": "TED (avviso non direttamente consultabile)",
-          "url": "https://ted.europa.eu/en/notice/-/detail/830780-2026"
+          "name": "Ufficio Stampa Basilicata",
+          "url": "https://ufficiostampabasilicata.it/2026/12/02/appalto-pulizie-al-san-carlo-stabilizzati-11-lavoratori-precari/"
         }
       ]
     },
     {
-      "title": "Rosignano Marittimo: modifica della raccolta del vetro",
-      "company": "REA – Risorse Ambientali",
-      "date": "2026-12-01",
-      "category": "Ultimi 7 giorni · Organizzazione servizi ambientali",
-      "summary": "REA ha pubblicato il 30 novembre un avviso sulla modifica della raccolta del vetro a Rosignano Marittimo dal 1 dicembre. Importi e dettagli operativi non verificati.",
-      "relevance": "Da seguire per gli effetti sull'organizzazione dei percorsi di raccolta.",
+      "title": "Alessandria: confronto sindacale ARAL e proposta sulle discariche",
+      "company": "ARAL",
+      "date": "2026-12-02",
+      "category": "Ultime 24 ore (data di pubblicazione) · Impianti e relazioni industriali",
+      "summary": "Il Piccolo riferisce di un incontro di raffreddamento senza accordo e della proposta del presidente ARAL di innalzare le discariche di Solero e Mugarone per conferire circa 175 mila tonnellate entro il 2033. Non risulta un'autorizzazione definitiva dalla fonte consultata.",
+      "relevance": "Possibile evoluzione della capacità di smaltimento locale e vertenza da seguire.",
       "sources": [
         {
-          "name": "REA – sito aziendale",
-          "url": "https://www.reaspa.it/"
+          "name": "Il Piccolo",
+          "url": "https://www.ilpiccolo.net/2026/12/02/discariche-si-alzano-quelle-di-solero-e-mugarone/"
+        }
+      ]
+    },
+    {
+      "title": "Plures Alia: prestazioni essenziali per lo sciopero del 4 dicembre",
+      "company": "Plures Alia",
+      "date": "2026-12-01",
+      "category": "Ultimi 7 giorni · Organizzazione servizi ambientali",
+      "summary": "Comunicazione del 1 dicembre alle 11:30: possibili disservizi nei 65 comuni serviti nelle province di Firenze, Pistoia e Prato. Garantite le prestazioni indispensabili, comprese raccolte presso strutture sanitarie e interventi urgenti. Non è una vertenza aziendale autonoma.",
+      "relevance": "Riferimento organizzativo per contingenti e continuità dei servizi ambientali.",
+      "sources": [
+        {
+          "name": "Città metropolitana di Firenze – comunicato Alia",
+          "url": "https://met.cittametropolitana.fi.it/primopiano.aspx/comunicati/js/images/tpl/js/ansa2/images/ansa3/tpl/images/ico/tpl/news.aspx?n=406478"
         }
       ]
     }

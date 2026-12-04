@@ -44,16 +44,20 @@
       ]
     },
     {
-      "title": "Consip: aggiornamento esito facility management grandi immobili",
+      "title": "Consip: proroga per cinque lotti del Facility Management Grandi Immobili",
       "company": "Consip",
       "date": "2026-12-02",
-      "category": "Ultimi 7 giorni · Esiti di gara",
-      "summary": "Il repertorio ufficiale Consip indica come aggiudicato l'accordo quadro ID 2077 con data 2 dicembre. Non verificati singoli aggiudicatari e importi.",
-      "relevance": "Acquisire esiti per lotto e verificare eventuali cambi appalto.",
+      "category": "Ultimi 7 giorni · Proroghe",
+      "summary": "Il 2 dicembre Consip ha pubblicato una proroga temporale per i lotti 4, 18, 19, 20 e 21 dell’accordo quadro ID 2077. Non si tratta di una nuova aggiudicazione: quelle dei cinque lotti erano divenute efficaci il 13 dicembre 2022.",
+      "relevance": "La novità riguarda la durata, non l’identità degli aggiudicatari. La scheda Consip riporta gli esiti e gli importi originari per lotto.",
       "sources": [
         {
-          "name": "Consip",
-          "url": "https://www.consip.it/imprese/bandi?f%5B0%5D=ambito%3A4&f%5B1%5D=ambito%3A5&f%5B2%5D=ambito%3A7&f%5B3%5D=categoria_merceologica%3A25&f%5B4%5D=categoria_merceologica%3A27&f%5B5%5D=categoria_merceologica%3A29&f%5B6%5D=categoria_merceologica%3A33&f%5B7%5D=contratto%3A36&f%5B8%5D=contratto%3A37&page=0"
+          "name": "Consip – scheda, cronologia ed esiti per lotto",
+          "url": "https://www.consip.it/bandi/gara-fm-grandi-immobili"
+        },
+        {
+          "name": "Consip – documento di proroga (ZIP)",
+          "url": "https://www.consip.it/sites/default/files/bandi/fase_esecutiva/Adempimenti%20fase%20esecutiva_proroga_0.zip"
         }
       ]
     },
@@ -73,23 +77,19 @@
     },
     {
       "title": "Roma: esito pulizie Palazzo delle Esposizioni e MACRO",
-      "company": "Consorzio Stabile Eternity",
-      "date": "2026-12-02",
-      "category": "Ultimi 7 giorni · Aggiudicazioni",
-      "summary": "Due repertori riportano l'aggiudicazione al consorzio per circa 1.603.297 euro, CIG BC4F30CEBF. Le date differiscono (30 novembre e 2 dicembre); il bando ANAC conferma oggetto e valore stimato, non l'esito. Avviso TED non direttamente leggibile.",
-      "relevance": "Affidamento da riscontrare nell'atto di aggiudicazione.",
+      "company": "Consorzio Stabile Eternity Scarl",
+      "date": "2026-12-01",
+      "category": "Ultimi 7 giorni (data di pubblicazione GUUE) · Aggiudicazioni",
+      "summary": "L’avviso ufficiale TED 832111-2026 indica Consorzio Stabile Eternity Scarl come aggiudicatario delle pulizie del Palazzo delle Esposizioni e del MACRO (CIG BC4F30CEBF), con un’offerta di 1.603.297,25 euro e 14 offerte ricevute. Selezione del vincitore e conclusione del contratto il 30 novembre; pubblicazione in GUUE il 1° dicembre.",
+      "relevance": "Esito ufficiale del lotto unico per i due siti culturali di Roma.",
       "sources": [
         {
-          "name": "El Vínculo",
-          "url": "https://el-vinculo.com/it/gara/servizi-pulizie-palazzo-delle-esposizioni-e-macro-206569396"
+          "name": "TED – avviso ufficiale di aggiudicazione 832111-2026 (PDF)",
+          "url": "https://ted.europa.eu/it/notice/832111-2026/pdf"
         },
         {
-          "name": "ANAC – bando",
+          "name": "ANAC – bando e CIG",
           "url": "https://pubblicitalegale.anticorruzione.it/avvisi/580b7e73-8293-4561-90dd-cc00cb1aaaff"
-        },
-        {
-          "name": "iaGare",
-          "url": "https://iagare.com/gara/servizi-pulizie-palazzo-delle-esposizioni-e-macro-2b26056a-22ec-450e-926e-ea18013951cf/"
         }
       ]
     },

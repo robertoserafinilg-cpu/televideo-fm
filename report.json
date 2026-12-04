@@ -1,45 +1,109 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
-      "title": "San Carlo di Potenza: impegno alla stabilizzazione di 11 addetti alle pulizie",
-      "company": "CSL",
-      "date": "2026-12-02",
-      "category": "Ultime 24 ore (data di pubblicazione) · Relazioni industriali",
-      "summary": "Secondo Filcom Confsal Basilicata, il 2 dicembre è stato sottoscritto presso l'Ispettorato territoriale del lavoro di Potenza-Matera un verbale che prevede la trasformazione a tempo indeterminato di 11 contratti dal 1 gennaio 2027, a parità di mansioni. Il sindacato chiede inoltre un aumento delle ore. Verbale integrale non acquisito.",
-      "relevance": "Caso di stabilizzazione occupazionale nelle pulizie ospedaliere; da verificare l'attuazione e il monte ore.",
+      "title": "Consip: nuova gara nazionale pulizie e disinfestazione",
+      "company": "Consip",
+      "date": "2026-12-03",
+      "category": "Ultime 24 ore (data di pubblicazione) · Bandi",
+      "summary": "Pubblicazione ANAC 3 dicembre, GUUE 2 dicembre. Accordo quadro in 12 lotti: importo bandito 885 milioni, massimo stimato 1,4101 miliardi. Offerte entro 19 gennaio 2027 ore 16. Non è un'aggiudicazione.",
+      "relevance": "Opportunità nazionale di grande rilievo per il settore.",
       "sources": [
         {
-          "name": "Ufficio Stampa Basilicata",
-          "url": "https://ufficiostampabasilicata.it/2026/12/02/appalto-pulizie-al-san-carlo-stabilizzati-11-lavoratori-precari/"
+          "name": "Consip",
+          "url": "https://www.consip.it/bandi/accordo-quadro-servizi-di-pulizia-immobili-id-2981"
         }
       ]
     },
     {
-      "title": "Alessandria: confronto sindacale ARAL e proposta sulle discariche",
-      "company": "ARAL",
-      "date": "2026-12-02",
-      "category": "Ultime 24 ore (data di pubblicazione) · Impianti e relazioni industriali",
-      "summary": "Il Piccolo riferisce di un incontro di raffreddamento senza accordo e della proposta del presidente ARAL di innalzare le discariche di Solero e Mugarone per conferire circa 175 mila tonnellate entro il 2033. Non risulta un'autorizzazione definitiva dalla fonte consultata.",
-      "relevance": "Possibile evoluzione della capacità di smaltimento locale e vertenza da seguire.",
+      "title": "Toscana: cooperative sociali e accesso agli appalti",
+      "company": "Confcooperative Federsolidarietà Toscana",
+      "date": "2026-12-03",
+      "category": "Ultime 24 ore (data di pubblicazione) · Appalti e occupazione",
+      "summary": "Secondo il vicepresidente regionale, le cooperative sociali di tipo B occupano circa 2500 persone svantaggiate in Toscana e le regole di gara non ne valorizzano adeguatamente la specificità. Si tratta di una posizione associativa.",
+      "relevance": "Monitorare gare riservate e criteri sociali.",
       "sources": [
         {
-          "name": "Il Piccolo",
-          "url": "https://www.ilpiccolo.net/2026/12/02/discariche-si-alzano-quelle-di-solero-e-mugarone/"
+          "name": "La Nazione",
+          "url": "https://www.lanazione.it/firenze/economia/federsolidarieta-toscana-le-regole-degli-appalti-penalizzano-le-coop-sociali-di-tipo-b-c07f1f48"
         }
       ]
     },
     {
-      "title": "Plures Alia: prestazioni essenziali per lo sciopero del 4 dicembre",
-      "company": "Plures Alia",
-      "date": "2026-12-01",
-      "category": "Ultimi 7 giorni · Organizzazione servizi ambientali",
-      "summary": "Comunicazione del 1 dicembre alle 11:30: possibili disservizi nei 65 comuni serviti nelle province di Firenze, Pistoia e Prato. Garantite le prestazioni indispensabili, comprese raccolte presso strutture sanitarie e interventi urgenti. Non è una vertenza aziendale autonoma.",
-      "relevance": "Riferimento organizzativo per contingenti e continuità dei servizi ambientali.",
+      "title": "ASM Terni: esito favorevole per impianto sperimentale",
+      "company": "ASM Terni",
+      "date": "2026-11-30",
+      "category": "Ultimi 7 giorni · Impianti",
+      "summary": "La Regione Umbria ha pubblicato l'esito favorevole della conferenza di servizi sull'istanza per un impianto sperimentale di pirogassificazione dei rifiuti in via Giuseppe Ratini 4 a Terni. Non verificati investimento e avvio operativo.",
+      "relevance": "Monitorare autorizzazione finale e tecnologia di trattamento.",
       "sources": [
         {
-          "name": "Città metropolitana di Firenze – comunicato Alia",
-          "url": "https://met.cittametropolitana.fi.it/primopiano.aspx/comunicati/js/images/tpl/js/ansa2/images/ansa3/tpl/images/ico/tpl/news.aspx?n=406478"
+          "name": "Regione Umbria",
+          "url": "https://www.regione.umbria.it/ambiente-avvisi"
+        }
+      ]
+    },
+    {
+      "title": "Consip: aggiornamento esito facility management grandi immobili",
+      "company": "Consip",
+      "date": "2026-12-02",
+      "category": "Ultimi 7 giorni · Esiti di gara",
+      "summary": "Il repertorio ufficiale Consip indica come aggiudicato l'accordo quadro ID 2077 con data 2 dicembre. Non verificati singoli aggiudicatari e importi.",
+      "relevance": "Acquisire esiti per lotto e verificare eventuali cambi appalto.",
+      "sources": [
+        {
+          "name": "Consip",
+          "url": "https://www.consip.it/imprese/bandi?f%5B0%5D=ambito%3A4&f%5B1%5D=ambito%3A5&f%5B2%5D=ambito%3A7&f%5B3%5D=categoria_merceologica%3A25&f%5B4%5D=categoria_merceologica%3A27&f%5B5%5D=categoria_merceologica%3A29&f%5B6%5D=categoria_merceologica%3A33&f%5B7%5D=contratto%3A36&f%5B8%5D=contratto%3A37&page=0"
+        }
+      ]
+    },
+    {
+      "title": "Consip: gara macro-logistica sanitaria",
+      "company": "Consip",
+      "date": "2026-11-30",
+      "category": "Ultimi 7 giorni · Bandi",
+      "summary": "Pubblicato il bando ID 2952 per accordi quadro di macro-logistica sanitaria in nove lotti. Importi e durata non verificati.",
+      "relevance": "Opportunità di diversificazione nei servizi sanitari integrati.",
+      "sources": [
+        {
+          "name": "Consip",
+          "url": "https://www.consip.it/notizie-bandi/pubblicato-laq-macro-logistica-in-ambito-sanitario-id-2952"
+        }
+      ]
+    },
+    {
+      "title": "Roma: esito pulizie Palazzo delle Esposizioni e MACRO",
+      "company": "Consorzio Stabile Eternity",
+      "date": "2026-12-02",
+      "category": "Ultimi 7 giorni · Aggiudicazioni",
+      "summary": "Due repertori riportano l'aggiudicazione al consorzio per circa 1.603.297 euro, CIG BC4F30CEBF. Le date differiscono (30 novembre e 2 dicembre); il bando ANAC conferma oggetto e valore stimato, non l'esito. Avviso TED non direttamente leggibile.",
+      "relevance": "Affidamento da riscontrare nell'atto di aggiudicazione.",
+      "sources": [
+        {
+          "name": "El Vínculo",
+          "url": "https://el-vinculo.com/it/gara/servizi-pulizie-palazzo-delle-esposizioni-e-macro-206569396"
+        },
+        {
+          "name": "ANAC – bando",
+          "url": "https://pubblicitalegale.anticorruzione.it/avvisi/580b7e73-8293-4561-90dd-cc00cb1aaaff"
+        },
+        {
+          "name": "iaGare",
+          "url": "https://iagare.com/gara/servizi-pulizie-palazzo-delle-esposizioni-e-macro-2b26056a-22ec-450e-926e-ea18013951cf/"
+        }
+      ]
+    },
+    {
+      "title": "Ladispoli: gara trattamento rifiuti residui",
+      "company": "Comune di Ladispoli",
+      "date": "2026-11-26",
+      "category": "Ultimi 30 giorni · Approfondimento commerciale",
+      "summary": "Bando GUUE del 26 novembre, CIG BDF9573800: 2.428.577,98 euro IVA esclusa, 12 mesi, prezzo più basso, offerte entro 10 dicembre ore 9.",
+      "relevance": "Opportunità nel Lazio per impianti di recupero.",
+      "sources": [
+        {
+          "name": "Città metropolitana di Roma Capitale",
+          "url": "https://portalegare.cittametropolitanaroma.it/portalegare/index.php/bandi?RicQ=YES&VisQ=SI&bando=657729&getdettaglio=yes&jk=&scadenzaBando=2026-12-10T09%3A00%3A00&tipoDoc=BANDO_GARA_PORTALE&tipobando=Bando&xslt=XSLT_BANDO_GARA_PORTALE"
         }
       ]
     }

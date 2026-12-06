@@ -1,109 +1,61 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-06",
   "items": [
     {
-      "title": "Consip: nuova gara nazionale pulizie e disinfestazione",
-      "company": "Consip",
-      "date": "2026-12-03",
-      "category": "Ultime 24 ore (data di pubblicazione) · Bandi",
-      "summary": "Pubblicazione ANAC 3 dicembre, GUUE 2 dicembre. Accordo quadro in 12 lotti: importo bandito 885 milioni, massimo stimato 1,4101 miliardi. Offerte entro 19 gennaio 2027 ore 16. Non è un'aggiudicazione.",
-      "relevance": "Opportunità nazionale di grande rilievo per il settore.",
+      "title": "AMIU Genova: affidamento per raccolta straordinaria durante le festività",
+      "company": "AMIU Genova",
+      "date": "2026-12-04",
+      "category": "Ultimi 7 giorni · Aggiudicazioni",
+      "summary": "Il portale ufficiale pubblica l'esito aggiudicato della procedura G06981, CIG BE20CB5631, per un accordo quadro con un operatore per raccolta straordinaria di rifiuti al suolo nel periodo dicembre 2026-gennaio 2027. Importo e aggiudicatario non acquisiti.",
+      "relevance": "Esempio di pianificazione della capacità operativa aggiuntiva durante le festività.",
       "sources": [
         {
-          "name": "Consip",
-          "url": "https://www.consip.it/bandi/accordo-quadro-servizi-di-pulizia-immobili-id-2981"
+          "name": "AMIU Genova",
+          "url": "https://portaleappalti.amiu.genova.it/PortaleAppalti/it/ppgare_esiti_lista.wp"
         }
       ]
     },
     {
-      "title": "Toscana: cooperative sociali e accesso agli appalti",
-      "company": "Confcooperative Federsolidarietà Toscana",
-      "date": "2026-12-03",
-      "category": "Ultime 24 ore (data di pubblicazione) · Appalti e occupazione",
-      "summary": "Secondo il vicepresidente regionale, le cooperative sociali di tipo B occupano circa 2500 persone svantaggiate in Toscana e le regole di gara non ne valorizzano adeguatamente la specificità. Si tratta di una posizione associativa.",
-      "relevance": "Monitorare gare riservate e criteri sociali.",
-      "sources": [
-        {
-          "name": "La Nazione",
-          "url": "https://www.lanazione.it/firenze/economia/federsolidarieta-toscana-le-regole-degli-appalti-penalizzano-le-coop-sociali-di-tipo-b-c07f1f48"
-        }
-      ]
-    },
-    {
-      "title": "ASM Terni: esito favorevole per impianto sperimentale",
-      "company": "ASM Terni",
-      "date": "2026-11-30",
-      "category": "Ultimi 7 giorni · Impianti",
-      "summary": "La Regione Umbria ha pubblicato l'esito favorevole della conferenza di servizi sull'istanza per un impianto sperimentale di pirogassificazione dei rifiuti in via Giuseppe Ratini 4 a Terni. Non verificati investimento e avvio operativo.",
-      "relevance": "Monitorare autorizzazione finale e tecnologia di trattamento.",
-      "sources": [
-        {
-          "name": "Regione Umbria",
-          "url": "https://www.regione.umbria.it/ambiente-avvisi"
-        }
-      ]
-    },
-    {
-      "title": "Consip: proroga per cinque lotti del Facility Management Grandi Immobili",
-      "company": "Consip",
-      "date": "2026-12-02",
-      "category": "Ultimi 7 giorni · Proroghe",
-      "summary": "Il 2 dicembre Consip ha pubblicato una proroga temporale per i lotti 4, 18, 19, 20 e 21 dell’accordo quadro ID 2077. Non si tratta di una nuova aggiudicazione: quelle dei cinque lotti erano divenute efficaci il 13 dicembre 2022.",
-      "relevance": "La novità riguarda la durata, non l’identità degli aggiudicatari. La scheda Consip riporta gli esiti e gli importi originari per lotto.",
-      "sources": [
-        {
-          "name": "Consip – scheda, cronologia ed esiti per lotto",
-          "url": "https://www.consip.it/bandi/gara-fm-grandi-immobili"
-        },
-        {
-          "name": "Consip – documento di proroga (ZIP)",
-          "url": "https://www.consip.it/sites/default/files/bandi/fase_esecutiva/Adempimenti%20fase%20esecutiva_proroga_0.zip"
-        }
-      ]
-    },
-    {
-      "title": "Consip: gara macro-logistica sanitaria",
-      "company": "Consip",
-      "date": "2026-11-30",
-      "category": "Ultimi 7 giorni · Bandi",
-      "summary": "Pubblicato il bando ID 2952 per accordi quadro di macro-logistica sanitaria in nove lotti. Importi e durata non verificati.",
-      "relevance": "Opportunità di diversificazione nei servizi sanitari integrati.",
-      "sources": [
-        {
-          "name": "Consip",
-          "url": "https://www.consip.it/notizie-bandi/pubblicato-laq-macro-logistica-in-ambito-sanitario-id-2952"
-        }
-      ]
-    },
-    {
-      "title": "Roma: esito pulizie Palazzo delle Esposizioni e MACRO",
-      "company": "Consorzio Stabile Eternity Scarl",
-      "date": "2026-12-01",
-      "category": "Ultimi 7 giorni (data di pubblicazione GUUE) · Aggiudicazioni",
-      "summary": "L’avviso ufficiale TED 832111-2026 indica Consorzio Stabile Eternity Scarl come aggiudicatario delle pulizie del Palazzo delle Esposizioni e del MACRO (CIG BC4F30CEBF), con un’offerta di 1.603.297,25 euro e 14 offerte ricevute. Selezione del vincitore e conclusione del contratto il 30 novembre; pubblicazione in GUUE il 1° dicembre.",
-      "relevance": "Esito ufficiale del lotto unico per i due siti culturali di Roma.",
-      "sources": [
-        {
-          "name": "TED – avviso ufficiale di aggiudicazione 832111-2026 (PDF)",
-          "url": "https://ted.europa.eu/it/notice/832111-2026/pdf"
-        },
-        {
-          "name": "ANAC – bando e CIG",
-          "url": "https://pubblicitalegale.anticorruzione.it/avvisi/580b7e73-8293-4561-90dd-cc00cb1aaaff"
-        }
-      ]
-    },
-    {
-      "title": "Ladispoli: gara trattamento rifiuti residui",
-      "company": "Comune di Ladispoli",
-      "date": "2026-11-26",
+      "title": "Matera: gara pluriennale per l'igiene urbana",
+      "company": "Comune di Matera",
+      "date": "2026-11-27",
       "category": "Ultimi 30 giorni · Approfondimento commerciale",
-      "summary": "Bando GUUE del 26 novembre, CIG BDF9573800: 2.428.577,98 euro IVA esclusa, 12 mesi, prezzo più basso, offerte entro 10 dicembre ore 9.",
-      "relevance": "Opportunità nel Lazio per impianti di recupero.",
+      "summary": "Procedura G01757, CIG BDFE565116, pubblicata il 27 novembre. Il portale comunale indica 100.607.611 euro; repertori dell'avviso europeo 827217-2026 indicano valore stimato di 145.881.035,95 euro e durata 96 mesi. Offerte entro 26 gennaio 2027 ore 10. La composizione della differenza fra importi resta da verificare.",
+      "relevance": "Opportunità commerciale di rilievo nazionale nell'igiene urbana.",
       "sources": [
         {
-          "name": "Città metropolitana di Roma Capitale",
-          "url": "https://portalegare.cittametropolitanaroma.it/portalegare/index.php/bandi?RicQ=YES&VisQ=SI&bando=657729&getdettaglio=yes&jk=&scadenzaBando=2026-12-10T09%3A00%3A00&tipoDoc=BANDO_GARA_PORTALE&tipobando=Bando&xslt=XSLT_BANDO_GARA_PORTALE"
+          "name": "Comune di Matera",
+          "url": "https://gare.comune.matera.it/PortaleAppalti/it/ppgare_bandi_lista.wp"
+        },
+        {
+          "name": "HelloTender – riproduzione avviso europeo",
+          "url": "https://www.hellotender.eu/it/gare/procedura-telematica-aperta-per-laffidamento-del-827217-2026"
+        },
+        {
+          "name": "Ossian",
+          "url": "https://ossian.cloud/bandi/avviso/72f1c6ee-e9a9-4b47-b185-50892d4599a3.html"
+        }
+      ]
+    },
+    {
+      "title": "Lombardia: pubblicazione esiti facility management sanitario ARIA",
+      "company": "ARIA / Carbotermo / Eletecno / Axioma / Sistec / Siram",
+      "date": "2026-12-04",
+      "category": "Ultimi 7 giorni · Pubblicazione esiti",
+      "summary": "Due repertori riportano la pubblicazione degli esiti della procedura ARIA_2025_401 il 4 dicembre, valore stimato 99.809.708 euro. ARIA documenta precedenti aggiudicazioni e riaggiudicazione del lotto 1 a luglio: non sono cinque nuove aggiudicazioni. I repertori indicano Carbotermo, Eletecno ST, Axioma Energy Services, Sistec con altri operatori e Siram; Dussmann e Coopservice figurano tra gli offerenti secondo El Vínculo. Avviso TED 840656-2026 non direttamente accessibile.",
+      "relevance": "Monitoraggio della concorrenza nella manutenzione impiantistica sanitaria; importi contrattuali da verificare.",
+      "sources": [
+        {
+          "name": "ARIA",
+          "url": "https://www.ariaspa.it/wps/portal/Aria/Home/bandi-convenzioni/bandi-di-gara/avvisi-sui-bandi/DettaglioAvvisoGare/ARIA_2025_da400_a499/avv-11-giu-aria-2025-401/avv-11-giu-aria-2025-401"
+        },
+        {
+          "name": "AvvisaGare",
+          "url": "https://avvisagare.it/bando/e5287c77-1753-475a-8ed1-29e108327e7b/"
+        },
+        {
+          "name": "El Vínculo",
+          "url": "https://el-vinculo.com/it/gara/aria-2025-401-gara-per-l-affidamento-dei-servizi-di-manutenzione-degli-immobili-211076862"
         }
       ]
     }

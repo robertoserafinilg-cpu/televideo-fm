@@ -6,9 +6,17 @@
       "company": "Cosp Tecno Service / Gesenu / SEA / ISEDA",
       "date": "2026-12-11",
       "category": "Ultimi 7 giorni · Dossier prioritario · Contenzioso",
-      "summary": "Secondo RAI TGR Lazio e TusciaUp, la sentenza del Consiglio di Stato pubblicata l'11 dicembre annulla l'aggiudicazione dell'igiene urbana di Viterbo a Gesenu–Cosp e dispone il subentro SEA–ISEDA, previsto entro il 31 dicembre previa verifica dei requisiti. Notizia già trattata in chat, qui pubblicata per la prima volta sul portale. Il 15 dicembre il Corriere di Viterbo torna sulla vicenda; non risulta da queste fonti un nuovo provvedimento. Testo integrale della sentenza non acquisito. Secondo la rassegna del 14 dicembre, la gara vale circa 76 milioni di euro (importo da verificare negli atti), durata 48 mesi con opzione di 24. La stampa indica sentenza n. 9091/2026 e ricorso n. 8005/2025. Il Comune ha dichiarato di voler garantire continuità del servizio e tutela occupazionale; non è stato acquisito un accordo sindacale o un nuovo atto di esecuzione.",
+      "summary": "Secondo RAI TGR Lazio e TusciaUp, la sentenza del Consiglio di Stato pubblicata l'11 dicembre annulla l'aggiudicazione dell'igiene urbana di Viterbo a Gesenu–Cosp e dispone il subentro SEA–ISEDA, previsto entro il 31 dicembre previa verifica dei requisiti. Il 15 dicembre il Corriere di Viterbo torna sulla vicenda; non risulta da queste fonti un nuovo provvedimento. Testo integrale della sentenza non acquisito. CIG B0E026EF2D: 51.699.211,23 euro a base per 48 mesi; 46.790.542,63 euro di aggiudicazione originaria a Gesenu–Cosp; 76.486.958,72 euro di valore stimato della gara, che comprende l'opzione di rinnovo di 24 mesi. Importi al netto IVA. La stampa indica sentenza n. 9091/2026 e ricorso n. 8005/2025. Il Comune ha dichiarato di voler garantire continuità del servizio e tutela occupazionale; non è stato acquisito un accordo sindacale o un nuovo atto di esecuzione.",
       "relevance": "Monitorare atti di subentro, continuità del servizio e tutela occupazionale. Il valore della gara non equivale alla perdita di fatturato della singola impresa.",
       "sources": [
+        {
+          "name": "Comune di Viterbo – Determina 676/2025",
+          "url": "https://comviterbo.maggiolicloud.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action?codice=G02413&id=9520&idprg="
+        },
+        {
+          "name": "Comune di Viterbo – Scheda del lotto",
+          "url": "https://comviterbo.maggiolicloud.it/PortaleAppalti/it/ppgare_esiti_lista.wp?actionPath=%2FExtStr2%2Fdo%2FFrontEnd%2FEsiti%2FviewLotti.action&codice=G02413&currentFrame=7&ext="
+        },
         {
           "name": "RAI TGR Lazio – 13 dicembre",
           "url": "https://www.rainews.it/tgr/lazio/articoli/2026/12/viterbo-il-consiglio-di-stato-ribalta-lesito-della-gara-dappalto-per-la-gestione-rifiuti-ff7f2ead-dc59-447b-a2ea-1f453d38570f.html"
@@ -28,12 +36,16 @@
       "company": "Comune di Ladispoli / Città metropolitana di Roma Capitale",
       "date": "2026-12-14",
       "category": "Ultime 24 ore · Appalti",
-      "summary": "Lazio, 14 dicembre ore 15:32. Pubblicato il verbale della seduta pubblica relativo alla proposta di aggiudicazione della procedura PA VSF26-26-SUA, CIG BDF9573800, CPV 90513200-8. Importo a base di gara 2.428.577,98 euro. Aggiudicatario e durata non acquisiti. Non è un'aggiudicazione definitiva.",
+      "summary": "Lazio, 14 dicembre ore 15:32. Pubblicato il verbale della seduta pubblica relativo alla proposta di aggiudicazione della procedura PA VSF26-26-SUA, CIG BDF9573800, CPV 90513200-8. Il bando rettificato indica una durata di 12 mesi e un importo a base di gara di 2.428.577,98 euro, IVA esclusa. Il verbale riguarda una proposta, non un'aggiudicazione definitiva.",
       "relevance": "Avanzamento rispetto alla gara in scadenza già segnalata; interesse per operatori con capacità impiantistica.",
       "sources": [
         {
           "name": "Città metropolitana di Roma Capitale – Portale gare",
           "url": "https://portalegare.cittametropolitanaroma.it/portalegare/index.php/bandi?RicQ=YES&VisQ=SI&bando=657729&getdettaglio=yes&jk=&scadenzaBando=2026-12-14T09%3A00%3A00&tipoDoc=BANDO_GARA_PORTALE&tipobando=Esito&xslt=XSLT_BANDO_GARA_PORTALE"
+        },
+        {
+          "name": "Città metropolitana di Roma Capitale – Bando rettificato",
+          "url": "https://portalegare.cittametropolitanaroma.it/portalegare/index.php/bandi?RicQ=YES&VisQ=SI&bando=657729&getdettaglio=yes&jk=&scadenzaBando=2026-12-14T09%3A00%3A00&tipoDoc=BANDO_GARA_PORTALE&tipobando=Bando&xslt=XSLT_BANDO_GARA_PORTALE"
         }
       ]
     },
@@ -53,15 +65,19 @@
     },
     {
       "title": "AMIU Genova: affidamento per raccolta straordinaria durante le festività",
-      "company": "AMIU Genova",
+      "company": "AMIU Genova / Archimede Società Cooperativa Sociale",
       "date": "2026-12-04",
       "category": "Archivio edizione 6 dicembre · Ultimi 7 giorni · Aggiudicazioni",
-      "summary": "Il portale ufficiale pubblica l'esito aggiudicato della procedura G06981, CIG BE20CB5631, per un accordo quadro con un operatore per raccolta straordinaria di rifiuti al suolo nel periodo dicembre 2026-gennaio 2027. Importo e aggiudicatario non acquisiti.",
+      "summary": "Il portale ufficiale pubblica l'esito aggiudicato della procedura G06981, CIG BE20CB5631, per un accordo quadro con un operatore per raccolta straordinaria di rifiuti al suolo nel periodo dicembre 2026-gennaio 2027. Affidamento ad Archimede Società Cooperativa Sociale del 3 dicembre, esito pubblicato il 4 dicembre. La scheda del lotto indica 38.798,00 euro a base di gara; non è l'importo accertato di aggiudicazione.",
       "relevance": "Esempio di pianificazione della capacità operativa aggiuntiva durante le festività.",
       "sources": [
         {
-          "name": "AMIU Genova",
-          "url": "https://portaleappalti.amiu.genova.it/PortaleAppalti/it/ppgare_esiti_lista.wp"
+          "name": "AMIU Genova – Scheda del lotto G06981",
+          "url": "https://portaleappalti.amiu.genova.it/PortaleAppalti/it/ppgare_esiti_lista.wp?actionPath=%2FExtStr2%2Fdo%2FFrontEnd%2FEsiti%2FviewLotti.action&codice=G06981&currentFrame=7&ext="
+        },
+        {
+          "name": "AMIU Genova – Esito della procedura",
+          "url": "https://portaleappalti.amiu.genova.it/PortaleAppalti/it/ppgare_esiti_lista.wp?actionPath=%2FExtStr2%2Fdo%2FFrontEnd%2FEsiti%2Fview.action&codice=G06981&currentFrame=7"
         }
       ]
     },
@@ -70,7 +86,7 @@
       "company": "Comune di Matera",
       "date": "2026-11-27",
       "category": "Archivio edizione 6 dicembre · Ultimi 30 giorni · Approfondimento commerciale",
-      "summary": "Procedura G01757, CIG BDFE565116, pubblicata il 27 novembre. Il portale comunale indica 100.607.611 euro; repertori dell'avviso europeo 827217-2026 indicano valore stimato di 145.881.035,95 euro e durata 96 mesi. Offerte entro 26 gennaio 2027 ore 10. La composizione della differenza fra importi resta da verificare.",
+      "summary": "Procedura G01757, CIG BDFE565116, pubblicata dal Comune il 27 novembre. Durata di 96 mesi e base di gara di 100.607.611,00 euro. Il valore stimato di 145.881.035,95 euro (IVA esclusa) comprende la proroga biennale facoltativa di 25.151.902,75 euro e il quinto d'obbligo fino a 20.121.522,20 euro. Offerte entro il 26 gennaio 2027 alle 10:00.",
       "relevance": "Opportunità commerciale di rilievo nazionale nell'igiene urbana.",
       "sources": [
         {
@@ -78,12 +94,12 @@
           "url": "https://gare.comune.matera.it/PortaleAppalti/it/ppgare_bandi_lista.wp"
         },
         {
-          "name": "HelloTender – riproduzione avviso europeo",
-          "url": "https://www.hellotender.eu/it/gare/procedura-telematica-aperta-per-laffidamento-del-827217-2026"
+          "name": "Comune di Matera – Disciplinare, § 3.4",
+          "url": "https://gare.comune.matera.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action?codice=G01757&id=38027&idprg="
         },
         {
-          "name": "Ossian",
-          "url": "https://ossian.cloud/bandi/avviso/72f1c6ee-e9a9-4b47-b185-50892d4599a3.html"
+          "name": "TED – Avviso 827217-2026",
+          "url": "https://ted.europa.eu/it/notice/827217-2026/pdf#page=2"
         }
       ]
     },

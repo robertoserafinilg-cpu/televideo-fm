@@ -6,7 +6,7 @@
       "company": "Cosp Tecno Service / Gesenu / SEA / ISEDA",
       "date": "2026-12-11",
       "category": "Ultimi 7 giorni · Dossier prioritario · Contenzioso",
-      "summary": "Secondo RAI TGR Lazio e TusciaUp, la sentenza del Consiglio di Stato pubblicata l'11 dicembre annulla l'aggiudicazione dell'igiene urbana di Viterbo a Gesenu–Cosp e dispone il subentro SEA–ISEDA, previsto entro il 31 dicembre previa verifica dei requisiti. Notizia già trattata in chat, qui pubblicata per la prima volta sul portale. Il 15 dicembre il Corriere di Viterbo torna sulla vicenda; non risulta da queste fonti un nuovo provvedimento. Testo integrale della sentenza non acquisito.",
+      "summary": "Secondo RAI TGR Lazio e TusciaUp, la sentenza del Consiglio di Stato pubblicata l'11 dicembre annulla l'aggiudicazione dell'igiene urbana di Viterbo a Gesenu–Cosp e dispone il subentro SEA–ISEDA, previsto entro il 31 dicembre previa verifica dei requisiti. Notizia già trattata in chat, qui pubblicata per la prima volta sul portale. Il 15 dicembre il Corriere di Viterbo torna sulla vicenda; non risulta da queste fonti un nuovo provvedimento. Testo integrale della sentenza non acquisito. Secondo la rassegna del 14 dicembre, la gara vale circa 76 milioni di euro (importo da verificare negli atti), durata 48 mesi con opzione di 24. La stampa indica sentenza n. 9091/2026 e ricorso n. 8005/2025. Il Comune ha dichiarato di voler garantire continuità del servizio e tutela occupazionale; non è stato acquisito un accordo sindacale o un nuovo atto di esecuzione.",
       "relevance": "Monitorare atti di subentro, continuità del servizio e tutela occupazionale. Il valore della gara non equivale alla perdita di fatturato della singola impresa.",
       "sources": [
         {
@@ -20,6 +20,34 @@
         {
           "name": "Corriere di Viterbo – 15 dicembre",
           "url": "https://www.corrierediviterbo.it/attualita/i-civici-si-schiantano-sullappalto-rifiuti/"
+        }
+      ]
+    },
+    {
+      "title": "Ladispoli: pubblicato il verbale della proposta di aggiudicazione per lo smaltimento dei rifiuti",
+      "company": "Comune di Ladispoli / Città metropolitana di Roma Capitale",
+      "date": "2026-12-14",
+      "category": "Ultime 24 ore · Appalti",
+      "summary": "Lazio, 14 dicembre ore 15:32. Pubblicato il verbale della seduta pubblica relativo alla proposta di aggiudicazione della procedura PA VSF26-26-SUA, CIG BDF9573800, CPV 90513200-8. Importo a base di gara 2.428.577,98 euro. Aggiudicatario e durata non acquisiti. Non è un'aggiudicazione definitiva.",
+      "relevance": "Avanzamento rispetto alla gara in scadenza già segnalata; interesse per operatori con capacità impiantistica.",
+      "sources": [
+        {
+          "name": "Città metropolitana di Roma Capitale – Portale gare",
+          "url": "https://portalegare.cittametropolitanaroma.it/portalegare/index.php/bandi?RicQ=YES&VisQ=SI&bando=657729&getdettaglio=yes&jk=&scadenzaBando=2026-12-14T09%3A00%3A00&tipoDoc=BANDO_GARA_PORTALE&tipobando=Esito&xslt=XSLT_BANDO_GARA_PORTALE"
+        }
+      ]
+    },
+    {
+      "title": "Agrigento: avanzamento della gara europea per i servizi di igiene urbana",
+      "company": "Regione Siciliana / Comuni dell'area agrigentina",
+      "date": "2026-12-09",
+      "category": "Ultimi 7 giorni · Appalti · Recupero rassegna",
+      "summary": "Avviso del 9 dicembre: convocazione della commissione per il lotto 2 il 14 dicembre alle 11, dopo verifica di congruità ai sensi dell'art. 110 D.Lgs. 36/2023, per formulare la proposta di aggiudicazione. La procedura generale interessa Agrigento, Aragona, Camastra, Canicattì, Castrofilippo, Casteltermini, Comitini, Grotte, Naro e Racalmuto. Importo, operatore ed esito effettivo non acquisiti.",
+      "relevance": "Monitorare proposta di aggiudicazione, congruità dell'offerta e condizioni del cambio appalto.",
+      "sources": [
+        {
+          "name": "Regione Siciliana – Avviso commissione",
+          "url": "https://appalti.regionesiciliana.lavoripubblici.sicilia.it/avvisi/dettaglio.php?codice=1694&codice_elemento=3401&modulo=gare&sub=3246"
         }
       ]
     },

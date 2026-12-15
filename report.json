@@ -1,11 +1,33 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-15",
   "items": [
+    {
+      "title": "PRIMO PIANO COSP – Viterbo: annullamento dell'aggiudicazione e subentro SEA–ISEDA",
+      "company": "Cosp Tecno Service / Gesenu / SEA / ISEDA",
+      "date": "2026-12-11",
+      "category": "Ultimi 7 giorni · Dossier prioritario · Contenzioso",
+      "summary": "Secondo RAI TGR Lazio e TusciaUp, la sentenza del Consiglio di Stato pubblicata l'11 dicembre annulla l'aggiudicazione dell'igiene urbana di Viterbo a Gesenu–Cosp e dispone il subentro SEA–ISEDA, previsto entro il 31 dicembre previa verifica dei requisiti. Notizia già trattata in chat, qui pubblicata per la prima volta sul portale. Il 15 dicembre il Corriere di Viterbo torna sulla vicenda; non risulta da queste fonti un nuovo provvedimento. Testo integrale della sentenza non acquisito.",
+      "relevance": "Monitorare atti di subentro, continuità del servizio e tutela occupazionale. Il valore della gara non equivale alla perdita di fatturato della singola impresa.",
+      "sources": [
+        {
+          "name": "RAI TGR Lazio – 13 dicembre",
+          "url": "https://www.rainews.it/tgr/lazio/articoli/2026/12/viterbo-il-consiglio-di-stato-ribalta-lesito-della-gara-dappalto-per-la-gestione-rifiuti-ff7f2ead-dc59-447b-a2ea-1f453d38570f.html"
+        },
+        {
+          "name": "TusciaUp – 13 dicembre",
+          "url": "https://www.tusciaup.com/appalto-rifiuti-viterbo-annullata-laggiudicazione-a-gesenu-cosp-e-disposto-il-subentro-di-sea-e-iseda/391928"
+        },
+        {
+          "name": "Corriere di Viterbo – 15 dicembre",
+          "url": "https://www.corrierediviterbo.it/attualita/i-civici-si-schiantano-sullappalto-rifiuti/"
+        }
+      ]
+    },
     {
       "title": "AMIU Genova: affidamento per raccolta straordinaria durante le festività",
       "company": "AMIU Genova",
       "date": "2026-12-04",
-      "category": "Ultimi 7 giorni · Aggiudicazioni",
+      "category": "Archivio edizione 6 dicembre · Ultimi 7 giorni · Aggiudicazioni",
       "summary": "Il portale ufficiale pubblica l'esito aggiudicato della procedura G06981, CIG BE20CB5631, per un accordo quadro con un operatore per raccolta straordinaria di rifiuti al suolo nel periodo dicembre 2026-gennaio 2027. Importo e aggiudicatario non acquisiti.",
       "relevance": "Esempio di pianificazione della capacità operativa aggiuntiva durante le festività.",
       "sources": [
@@ -19,7 +41,7 @@
       "title": "Matera: gara pluriennale per l'igiene urbana",
       "company": "Comune di Matera",
       "date": "2026-11-27",
-      "category": "Ultimi 30 giorni · Approfondimento commerciale",
+      "category": "Archivio edizione 6 dicembre · Ultimi 30 giorni · Approfondimento commerciale",
       "summary": "Procedura G01757, CIG BDFE565116, pubblicata il 27 novembre. Il portale comunale indica 100.607.611 euro; repertori dell'avviso europeo 827217-2026 indicano valore stimato di 145.881.035,95 euro e durata 96 mesi. Offerte entro 26 gennaio 2027 ore 10. La composizione della differenza fra importi resta da verificare.",
       "relevance": "Opportunità commerciale di rilievo nazionale nell'igiene urbana.",
       "sources": [
@@ -41,7 +63,7 @@
       "title": "Lombardia: pubblicazione esiti facility management sanitario ARIA",
       "company": "ARIA / Carbotermo / Eletecno / Axioma / Sistec / Siram",
       "date": "2026-12-04",
-      "category": "Ultimi 7 giorni · Pubblicazione esiti",
+      "category": "Archivio edizione 6 dicembre · Ultimi 7 giorni · Pubblicazione esiti",
       "summary": "Due repertori riportano la pubblicazione degli esiti della procedura ARIA_2025_401 il 4 dicembre, valore stimato 99.809.708 euro. ARIA documenta precedenti aggiudicazioni e riaggiudicazione del lotto 1 a luglio: non sono cinque nuove aggiudicazioni. I repertori indicano Carbotermo, Eletecno ST, Axioma Energy Services, Sistec con altri operatori e Siram; Dussmann e Coopservice figurano tra gli offerenti secondo El Vínculo. Avviso TED 840656-2026 non direttamente accessibile.",
       "relevance": "Monitoraggio della concorrenza nella manutenzione impiantistica sanitaria; importi contrattuali da verificare.",
       "sources": [

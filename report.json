@@ -1,127 +1,45 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "items": [
     {
-      "title": "PRIMO PIANO COSP – Viterbo: annullamento dell'aggiudicazione e subentro SEA–ISEDA",
-      "company": "Cosp Tecno Service / Gesenu / SEA / ISEDA",
+      "title": "Chiavari: Aurea Servizi supera Euro&Promos e Coopservice nella gara pulizie",
+      "company": "Aurea Servizi / Euro&Promos / Coopservice / ISSITALIA A. Barbato",
+      "date": "2026-12-15",
+      "category": "Ultime 24 ore · Aggiudicazione",
+      "summary": "Determinazione 2113 del 15 dicembre, CIG BD06E13B72: aggiudicazione definitiva ad Aurea Servizi S.r.l. per il triennio 2027–2029, con opzione di rinnovo triennale. 30 offerenti, 29 ammessi. Aurea 93,79 punti, Euro&Promos 93,52, Coopservice 90,28, ISSITALIA A. Barbato 89,98. Ribasso 11,88% sulle sole prestazioni ordinarie di 780.519,54 euro; valore complessivo non acquisito.",
+      "relevance": "Scarto di 0,27 punti tra le prime due offerte; forte pressione competitiva anche negli appalti comunali.",
+      "sources": [
+        {
+          "name": "Comune di Chiavari – esito ufficiale",
+          "url": "https://www.comune.chiavari.ge.it/s3/2049/allegati/esito-gara-pulizie_signed.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Sogliano al Rubicone: rettifica della procedura pulizie comunali",
+      "company": "Comune di Sogliano al Rubicone",
       "date": "2026-12-11",
-      "category": "Ultimi 7 giorni · Dossier prioritario · Contenzioso",
-      "summary": "Secondo RAI TGR Lazio e TusciaUp, la sentenza del Consiglio di Stato pubblicata l'11 dicembre annulla l'aggiudicazione dell'igiene urbana di Viterbo a Gesenu–Cosp e dispone il subentro SEA–ISEDA, previsto entro il 31 dicembre previa verifica dei requisiti. Il 15 dicembre il Corriere di Viterbo torna sulla vicenda; non risulta da queste fonti un nuovo provvedimento. Testo integrale della sentenza non acquisito. CIG B0E026EF2D: 51.699.211,23 euro a base per 48 mesi; 46.790.542,63 euro di aggiudicazione originaria a Gesenu–Cosp; 76.486.958,72 euro di valore stimato della gara, che comprende l'opzione di rinnovo di 24 mesi. Importi al netto IVA. La stampa indica sentenza n. 9091/2026 e ricorso n. 8005/2025. Il Comune ha dichiarato di voler garantire continuità del servizio e tutela occupazionale; non è stato acquisito un accordo sindacale o un nuovo atto di esecuzione.",
-      "relevance": "Monitorare atti di subentro, continuità del servizio e tutela occupazionale. Il valore della gara non equivale alla perdita di fatturato della singola impresa.",
+      "category": "Ultimi 7 giorni · Rettifica gara",
+      "summary": "Portale SATER aggiornato l'11 dicembre: affidamento diretto con invito revisionato per pulizie edifici comunali dal 1 gennaio 2027 al 31 dicembre 2029, importo 129.801,60 euro, prezzo più basso, finalità di inserimento lavorativo di persone svantaggiate. Offerte entro 15 dicembre; apertura amministrativa prevista il 16 dicembre alle 13.",
+      "relevance": "Opportunità per operatori locali e cooperazione sociale; esito da monitorare.",
       "sources": [
         {
-          "name": "Comune di Viterbo – Determina 676/2025",
-          "url": "https://comviterbo.maggiolicloud.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action?codice=G02413&id=9520&idprg="
-        },
-        {
-          "name": "Comune di Viterbo – Scheda del lotto",
-          "url": "https://comviterbo.maggiolicloud.it/PortaleAppalti/it/ppgare_esiti_lista.wp?actionPath=%2FExtStr2%2Fdo%2FFrontEnd%2FEsiti%2FviewLotti.action&codice=G02413&currentFrame=7&ext="
-        },
-        {
-          "name": "RAI TGR Lazio – 13 dicembre",
-          "url": "https://www.rainews.it/tgr/lazio/articoli/2026/12/viterbo-il-consiglio-di-stato-ribalta-lesito-della-gara-dappalto-per-la-gestione-rifiuti-ff7f2ead-dc59-447b-a2ea-1f453d38570f.html"
-        },
-        {
-          "name": "TusciaUp – 13 dicembre",
-          "url": "https://www.tusciaup.com/appalto-rifiuti-viterbo-annullata-laggiudicazione-a-gesenu-cosp-e-disposto-il-subentro-di-sea-e-iseda/391928"
-        },
-        {
-          "name": "Corriere di Viterbo – 15 dicembre",
-          "url": "https://www.corrierediviterbo.it/attualita/i-civici-si-schiantano-sullappalto-rifiuti/"
+          "name": "Intercent-ER / SATER",
+          "url": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE%4018724945"
         }
       ]
     },
     {
-      "title": "Ladispoli: pubblicato il verbale della proposta di aggiudicazione per lo smaltimento dei rifiuti",
-      "company": "Comune di Ladispoli / Città metropolitana di Roma Capitale",
-      "date": "2026-12-14",
-      "category": "Ultime 24 ore · Appalti",
-      "summary": "Lazio, 14 dicembre ore 15:32. Pubblicato il verbale della seduta pubblica relativo alla proposta di aggiudicazione della procedura PA VSF26-26-SUA, CIG BDF9573800, CPV 90513200-8. Il bando rettificato indica una durata di 12 mesi e un importo a base di gara di 2.428.577,98 euro, IVA esclusa. Il verbale riguarda una proposta, non un'aggiudicazione definitiva.",
-      "relevance": "Avanzamento rispetto alla gara in scadenza già segnalata; interesse per operatori con capacità impiantistica.",
+      "title": "Consip ID 2981: accordo quadro nazionale pulizie da 885 milioni",
+      "company": "Consip",
+      "date": "2026-12-03",
+      "category": "Ultimi 30 giorni · Approfondimento strategico",
+      "summary": "Bando GUUE del 2 dicembre e ANAC del 3 dicembre: 12 lotti, importo bandito 885 milioni, massimo stimato 1.410,1 milioni. Lotto Toscana-Marche-Umbria 90 milioni, Lazio 115 milioni, Abruzzo-Molise 30 milioni. Chiarimenti entro 18 dicembre ore 23:59, offerte entro 19 gennaio 2027 ore 16. Durata non acquisita. Non è una nuova aggiudicazione.",
+      "relevance": "I tre lotti di interesse territoriale valgono 235 milioni di importo bandito; dossier prioritario per capacità tecnica e commerciale.",
       "sources": [
         {
-          "name": "Città metropolitana di Roma Capitale – Portale gare",
-          "url": "https://portalegare.cittametropolitanaroma.it/portalegare/index.php/bandi?RicQ=YES&VisQ=SI&bando=657729&getdettaglio=yes&jk=&scadenzaBando=2026-12-14T09%3A00%3A00&tipoDoc=BANDO_GARA_PORTALE&tipobando=Esito&xslt=XSLT_BANDO_GARA_PORTALE"
-        },
-        {
-          "name": "Città metropolitana di Roma Capitale – Bando rettificato",
-          "url": "https://portalegare.cittametropolitanaroma.it/portalegare/index.php/bandi?RicQ=YES&VisQ=SI&bando=657729&getdettaglio=yes&jk=&scadenzaBando=2026-12-14T09%3A00%3A00&tipoDoc=BANDO_GARA_PORTALE&tipobando=Bando&xslt=XSLT_BANDO_GARA_PORTALE"
-        }
-      ]
-    },
-    {
-      "title": "Agrigento: avanzamento della gara europea per i servizi di igiene urbana",
-      "company": "Regione Siciliana / Comuni dell'area agrigentina",
-      "date": "2026-12-09",
-      "category": "Ultimi 7 giorni · Appalti · Recupero rassegna",
-      "summary": "Avviso del 9 dicembre: convocazione della commissione per il lotto 2 il 14 dicembre alle 11, dopo verifica di congruità ai sensi dell'art. 110 D.Lgs. 36/2023, per formulare la proposta di aggiudicazione. La procedura generale interessa Agrigento, Aragona, Camastra, Canicattì, Castrofilippo, Casteltermini, Comitini, Grotte, Naro e Racalmuto. Importo, operatore ed esito effettivo non acquisiti.",
-      "relevance": "Monitorare proposta di aggiudicazione, congruità dell'offerta e condizioni del cambio appalto.",
-      "sources": [
-        {
-          "name": "Regione Siciliana – Avviso commissione",
-          "url": "https://appalti.regionesiciliana.lavoripubblici.sicilia.it/avvisi/dettaglio.php?codice=1694&codice_elemento=3401&modulo=gare&sub=3246"
-        }
-      ]
-    },
-    {
-      "title": "AMIU Genova: affidamento per raccolta straordinaria durante le festività",
-      "company": "AMIU Genova / Archimede Società Cooperativa Sociale",
-      "date": "2026-12-04",
-      "category": "Archivio edizione 6 dicembre · Ultimi 7 giorni · Aggiudicazioni",
-      "summary": "Il portale ufficiale pubblica l'esito aggiudicato della procedura G06981, CIG BE20CB5631, per un accordo quadro con un operatore per raccolta straordinaria di rifiuti al suolo nel periodo dicembre 2026-gennaio 2027. Affidamento ad Archimede Società Cooperativa Sociale del 3 dicembre, esito pubblicato il 4 dicembre. La scheda del lotto indica 38.798,00 euro a base di gara; non è l'importo accertato di aggiudicazione.",
-      "relevance": "Esempio di pianificazione della capacità operativa aggiuntiva durante le festività.",
-      "sources": [
-        {
-          "name": "AMIU Genova – Scheda del lotto G06981",
-          "url": "https://portaleappalti.amiu.genova.it/PortaleAppalti/it/ppgare_esiti_lista.wp?actionPath=%2FExtStr2%2Fdo%2FFrontEnd%2FEsiti%2FviewLotti.action&codice=G06981&currentFrame=7&ext="
-        },
-        {
-          "name": "AMIU Genova – Esito della procedura",
-          "url": "https://portaleappalti.amiu.genova.it/PortaleAppalti/it/ppgare_esiti_lista.wp?actionPath=%2FExtStr2%2Fdo%2FFrontEnd%2FEsiti%2Fview.action&codice=G06981&currentFrame=7"
-        }
-      ]
-    },
-    {
-      "title": "Matera: gara pluriennale per l'igiene urbana",
-      "company": "Comune di Matera",
-      "date": "2026-11-27",
-      "category": "Archivio edizione 6 dicembre · Ultimi 30 giorni · Approfondimento commerciale",
-      "summary": "Procedura G01757, CIG BDFE565116, pubblicata dal Comune il 27 novembre. Durata di 96 mesi e base di gara di 100.607.611,00 euro. Il valore stimato di 145.881.035,95 euro (IVA esclusa) comprende la proroga biennale facoltativa di 25.151.902,75 euro e il quinto d'obbligo fino a 20.121.522,20 euro. Offerte entro il 26 gennaio 2027 alle 10:00.",
-      "relevance": "Opportunità commerciale di rilievo nazionale nell'igiene urbana.",
-      "sources": [
-        {
-          "name": "Comune di Matera",
-          "url": "https://gare.comune.matera.it/PortaleAppalti/it/ppgare_bandi_lista.wp"
-        },
-        {
-          "name": "Comune di Matera – Disciplinare, § 3.4",
-          "url": "https://gare.comune.matera.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action?codice=G01757&id=38027&idprg="
-        },
-        {
-          "name": "TED – Avviso 827217-2026",
-          "url": "https://ted.europa.eu/it/notice/827217-2026/pdf#page=2"
-        }
-      ]
-    },
-    {
-      "title": "Lombardia: pubblicazione esiti facility management sanitario ARIA",
-      "company": "ARIA / Carbotermo / Eletecno / Axioma / Sistec / Siram",
-      "date": "2026-12-04",
-      "category": "Archivio edizione 6 dicembre · Ultimi 7 giorni · Pubblicazione esiti",
-      "summary": "Due repertori riportano la pubblicazione degli esiti della procedura ARIA_2025_401 il 4 dicembre, valore stimato 99.809.708 euro. ARIA documenta precedenti aggiudicazioni e riaggiudicazione del lotto 1 a luglio: non sono cinque nuove aggiudicazioni. I repertori indicano Carbotermo, Eletecno ST, Axioma Energy Services, Sistec con altri operatori e Siram; Dussmann e Coopservice figurano tra gli offerenti secondo El Vínculo. Avviso TED 840656-2026 non direttamente accessibile.",
-      "relevance": "Monitoraggio della concorrenza nella manutenzione impiantistica sanitaria; importi contrattuali da verificare.",
-      "sources": [
-        {
-          "name": "ARIA",
-          "url": "https://www.ariaspa.it/wps/portal/Aria/Home/bandi-convenzioni/bandi-di-gara/avvisi-sui-bandi/DettaglioAvvisoGare/ARIA_2025_da400_a499/avv-11-giu-aria-2025-401/avv-11-giu-aria-2025-401"
-        },
-        {
-          "name": "AvvisaGare",
-          "url": "https://avvisagare.it/bando/e5287c77-1753-475a-8ed1-29e108327e7b/"
-        },
-        {
-          "name": "El Vínculo",
-          "url": "https://el-vinculo.com/it/gara/aria-2025-401-gara-per-l-affidamento-dei-servizi-di-manutenzione-degli-immobili-211076862"
+          "name": "Consip – scheda ufficiale ID 2981",
+          "url": "https://www.consip.it/bandi/accordo-quadro-servizi-di-pulizia-immobili-id-2981"
         }
       ]
     }

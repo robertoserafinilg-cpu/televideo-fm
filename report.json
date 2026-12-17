@@ -1,45 +1,17 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
-      "title": "Chiavari: Aurea Servizi supera Euro&Promos e Coopservice nella gara pulizie",
-      "company": "Aurea Servizi / Euro&Promos / Coopservice / ISSITALIA A. Barbato",
-      "date": "2026-12-15",
-      "category": "Ultime 24 ore · Aggiudicazione",
-      "summary": "Determinazione 2113 del 15 dicembre, CIG BD06E13B72: aggiudicazione definitiva ad Aurea Servizi S.r.l. per il triennio 2027–2029, con opzione di rinnovo triennale. 30 offerenti, 29 ammessi. Aurea 93,79 punti, Euro&Promos 93,52, Coopservice 90,28, ISSITALIA A. Barbato 89,98. Ribasso 11,88% sulle sole prestazioni ordinarie di 780.519,54 euro; valore complessivo non acquisito.",
-      "relevance": "Scarto di 0,27 punti tra le prime due offerte; forte pressione competitiva anche negli appalti comunali.",
+      "title": "Viterbo: preoccupazione per i lavoratori a termine in vista del subentro",
+      "company": "Cosp Tecno Service / Gesenu / Viterbo Ambiente / SEA / ISEDA",
+      "date": "2026-12-17",
+      "category": "Ultime 24 ore · Occupazione e cambio appalto",
+      "summary": "Il Corriere di Viterbo del 17 dicembre riferisce preoccupazioni per il personale a tempo determinato di Viterbo Ambiente in vista del subentro previsto il 31 dicembre. Non risultano dalla fonte accordi sottoscritti o decisioni definitive sui singoli rapporti di lavoro; il numero degli interessati non è verificato.",
+      "relevance": "Da verificare il perimetro della clausola sociale, i requisiti contrattuali per il passaggio e la continuità occupazionale. La segnalazione non equivale a un annuncio di licenziamenti.",
       "sources": [
         {
-          "name": "Comune di Chiavari – esito ufficiale",
-          "url": "https://www.comune.chiavari.ge.it/s3/2049/allegati/esito-gara-pulizie_signed.pdf"
-        }
-      ]
-    },
-    {
-      "title": "Sogliano al Rubicone: rettifica della procedura pulizie comunali",
-      "company": "Comune di Sogliano al Rubicone",
-      "date": "2026-12-11",
-      "category": "Ultimi 7 giorni · Rettifica gara",
-      "summary": "Portale SATER aggiornato l'11 dicembre: affidamento diretto con invito revisionato per pulizie edifici comunali dal 1 gennaio 2027 al 31 dicembre 2029, importo 129.801,60 euro, prezzo più basso, finalità di inserimento lavorativo di persone svantaggiate. Offerte entro 15 dicembre; apertura amministrativa prevista il 16 dicembre alle 13.",
-      "relevance": "Opportunità per operatori locali e cooperazione sociale; esito da monitorare.",
-      "sources": [
-        {
-          "name": "Intercent-ER / SATER",
-          "url": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE%4018724945"
-        }
-      ]
-    },
-    {
-      "title": "Consip ID 2981: accordo quadro nazionale pulizie da 885 milioni",
-      "company": "Consip",
-      "date": "2026-12-03",
-      "category": "Ultimi 30 giorni · Approfondimento strategico",
-      "summary": "Bando GUUE del 2 dicembre e ANAC del 3 dicembre: 12 lotti, importo bandito 885 milioni, massimo stimato 1.410,1 milioni. Lotto Toscana-Marche-Umbria 90 milioni, Lazio 115 milioni, Abruzzo-Molise 30 milioni. Chiarimenti entro 18 dicembre ore 23:59, offerte entro 19 gennaio 2027 ore 16. Durata non acquisita. Non è una nuova aggiudicazione.",
-      "relevance": "I tre lotti di interesse territoriale valgono 235 milioni di importo bandito; dossier prioritario per capacità tecnica e commerciale.",
-      "sources": [
-        {
-          "name": "Consip – scheda ufficiale ID 2981",
-          "url": "https://www.consip.it/bandi/accordo-quadro-servizi-di-pulizia-immobili-id-2981"
+          "name": "Corriere di Viterbo – 17 dicembre 2026",
+          "url": "https://www.corrierediviterbo.it/attualita/raccolta-rifiuti-a-viterbo-tremano-i-precari/"
         }
       ]
     }

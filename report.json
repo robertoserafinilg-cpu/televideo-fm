@@ -1,39 +1,31 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
-      "title": "Ventimiglia: vertenza sindacale nelle pulizie ferroviarie",
-      "company": "Coopservice",
-      "date": "2026-12-15",
-      "category": "Ultimi 7 giorni · Relazioni industriali",
-      "summary": "Filt CGIL e UILTrasporti, in una nota riportata dalla stampa locale il 15 dicembre, contestano la gestione di turni e pause e l'adeguatezza dei locali del personale addetto alle pulizie ferroviarie. Le sigle chiedono interventi e prospettano il ricorso alle autorità. Non sono stati acquisiti accertamenti ispettivi o repliche aziendali.",
-      "relevance": "Monitorare il confronto sindacale e la ripartizione delle responsabilità tra appaltatore e committente per gli spazi di servizio.",
+      "title": "Porto Mantovano: gara rifiuti in fase finale, contratto in scadenza",
+      "company": "Mantova Ambiente / Comune di Porto Mantovano",
+      "date": "2026-12-18",
+      "category": "Ultimi 7 giorni · Igiene ambientale e cambio appalto",
+      "summary": "Mantovauno riferisce il 18 dicembre che il contratto con Mantova Ambiente scade il 31 dicembre. Il Comune comunica che la gara per la concessione di otto anni è in fase finale. Secondo consiglieri di opposizione sarebbe stata chiesta una proroga di due mesi, non verificata con un atto ufficiale. Importo e aggiudicatario non acquisiti.",
+      "relevance": "Monitorare aggiudicazione, continuità del servizio e condizioni del passaggio; previsti nuovi sistemi di raccolta differenziata.",
       "sources": [
         {
-          "name": "ImperiaPost – nota congiunta",
-          "url": "https://imperiapost.it/840132/pulizia-dei-treni-a-ventimiglia-sindacati-contro-coopservice-turni-irregolari-pause-non-conformi-al-ccnl-e-locali-senza-luce-e-riscaldamento"
-        },
-        {
-          "name": "Riviera Time",
-          "url": "https://www.rivieratime.news/pulizie-dei-treni-a-ventimiglia-lavoratori-contro-coopservice-nessuna-tutela/"
+          "name": "Mantovauno",
+          "url": "https://mantovauno.it/home-page/raccolta-rifiuti-a-porto-mantovano-il-31-scade-il-contratto-servizio-non-ancora-affidato/"
         }
       ]
     },
     {
-      "title": "Bologna: accordo sulla refezione scolastica e uniformità contrattuale",
-      "company": "Dussmann / Camst / Cirfood / Gemos",
-      "date": "2026-12-15",
-      "category": "Ultimi 7 giorni · Cambio appalto e accordo sindacale",
-      "summary": "La stampa del 15 dicembre riferisce un accordo tra Comune e sindacati per circa 450 addetti. Il passaggio al CCNL della ristorazione interessa in particolare 198 lavoratrici precedentemente inquadrate nel Multiservizi presso Dussmann, con incrementi stimati di 70–90 euro lordi. Il servizio è affidato al raggruppamento Camst, Cirfood e Gemos; l'intesa limita il subappalto delle attività centrali.",
-      "relevance": "Caso significativo per la scelta del CCNL, la continuità occupazionale e il costo della manodopera nelle gare integrate.",
+      "title": "Consip: accordo quadro nazionale per la pulizia degli immobili",
+      "company": "Consip",
+      "date": "2026-12-03",
+      "category": "Approfondimento ultimi 30 giorni · Gara pubblica",
+      "summary": "Bando ID 2981 pubblicato il 3 dicembre, articolato in 12 lotti per complessivi 885 milioni di euro di importo bandito. Termine chiarimenti 18 dicembre, offerte entro il 19 gennaio 2027 alle 16. Nessuna aggiudicazione rilevata.",
+      "relevance": "Opportunità competitiva nazionale; Toscana-Marche-Umbria 90 milioni, Lazio 115 milioni, Abruzzo-Molise 30 milioni di importo bandito.",
       "sources": [
         {
-          "name": "Italia a Tavola",
-          "url": "https://www.italiaatavola.net/horeca/2026/12/15/bologna-198-lavoratrici-delle-mense-scolastiche-avranno-uno-stipendio-piu-alto/122937/"
-        },
-        {
-          "name": "Il Resto del Carlino",
-          "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/stipendi-migliori-e-no-al-c32039e0"
+          "name": "Consip",
+          "url": "https://www.consip.it/bandi/accordo-quadro-servizi-di-pulizia-immobili-id-2981"
         }
       ]
     }

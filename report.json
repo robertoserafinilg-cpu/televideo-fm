@@ -28,6 +28,38 @@
           "url": "https://cuccastellidellasapienza.tuttogare.it/gare/dettaglio.php?codice=403"
         }
       ]
+    },
+    {
+      "title": "Taranto: Ecologica annuncia il pagamento delle tredicesime, revocato lo sciopero",
+      "company": "Ecologica S.p.A.",
+      "date": "2026-12-19",
+      "category": "Ultime 24 ore · Relazioni industriali",
+      "summary": "Secondo ANSA (19 dicembre, ore 18:18) e TarantoSera (20 dicembre), dopo la nota aziendale del 19 dicembre sull'impegno a corrispondere la tredicesima a tutti i dipendenti, Filcams, Fisascat, Uiltrasporti e Usb hanno revocato lo sciopero del 21 dicembre. Restano aperti i crediti verso Acciaierie d’Italia. Non verificato l'effettivo accredito.",
+      "relevance": "Rischio di liquidità e continuità salariale negli appalti industriali.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://videoembed.ansa.it/puglia/notizie/2026/12/19/ex-ilva-tredicesime-pagate-revocato-lo-sciopero-alla-ecologica_76cda37f-1772-4837-8c5f-8d938071e4c7.html"
+        },
+        {
+          "name": "TarantoSera",
+          "url": "https://tarantosera.it/2026/12/20/ex-ilva-tredicesime-pagate-revocato-lo-sciopero-alla-ecologica/"
+        }
+      ]
+    },
+    {
+      "title": "Bologna: vertenza nelle pulizie aeroportuali dopo il subentro di La Lucente",
+      "company": "La Lucente",
+      "date": "2026-12-16",
+      "category": "Ultimi 7 giorni · Cambio appalto e relazioni industriali",
+      "summary": "Il Resto del Carlino del 16 dicembre riferisce di uno sciopero proclamato nelle pulizie dell'aeroporto Marconi. Filcams denuncia riduzioni retributive, criticità sui riposi e sulla sicurezza dopo il subentro di maggio. La Lucente dichiara disponibilità al confronto. Le contestazioni non costituiscono accertamenti.",
+      "relevance": "Attenzione alla sostenibilità delle condizioni di lavoro dopo i cambi appalto e al ruolo del committente.",
+      "sources": [
+        {
+          "name": "Il Resto del Carlino",
+          "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/aeroporto-oggi-lo-sciopero-del-2ec76098"
+        }
+      ]
     }
   ]
 }

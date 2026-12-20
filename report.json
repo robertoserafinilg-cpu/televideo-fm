@@ -1,67 +1,17 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "items": [
     {
-      "title": "Viterbo: il cambio appalto apre il nodo dei contratti a termine",
-      "company": "Cosp Tecno Service / Gesenu / SEA / ISEDA",
-      "date": "2026-12-17",
-      "category": "Ultimi 7 giorni · Cambio appalto e occupazione",
-      "summary": "Viterbo Netweek e Corriere di Viterbo del 17 dicembre segnalano preoccupazioni per la continuità occupazionale degli assunti a termine in vista del subentro previsto il 31 dicembre. Il numero degli interessati non è confermato; non risulta acquisito un accordo sindacale specifico.",
-      "relevance": "Da verificare il perimetro della clausola sociale, i requisiti contrattuali e le garanzie per il personale a termine; nessun esubero accertato dalle fonti consultate.",
+      "title": "Viterbo: riconosciuto debito fuori bilancio verso Gesenu per 2,14 milioni",
+      "company": "Gesenu / Comune di Viterbo / CNS",
+      "date": "2026-12-19",
+      "category": "Ultimi 7 giorni · Contenzioso e bilancio pubblico",
+      "summary": "Cronaca di Viterbo del 19 dicembre riferisce che con delibera n. 105 del 10 dicembre 2026 il Consiglio comunale ha riconosciuto un debito fuori bilancio di 2.143.489,24 euro verso Gesenu, relativo al precedente appalto del 2012 affidato a Gesenu e CNS. Gli interessi sono da quantificare separatamente; secondo la testata il Comune ha presentato ricorso in Cassazione. Atto originale non acquisito.",
+      "relevance": "Dossier distinto dal subentro SEA–ISEDA; rilevante per il rischio di contenzioso e la gestione finanziaria degli appalti ambientali. Nessun credito attribuito a COSP.",
       "sources": [
         {
-          "name": "Viterbo Netweek",
-          "url": "https://viterbonetweek.it/viterbo/appalto-rifiuti-a-viterbo-paura-per-i-precari/"
-        },
-        {
-          "name": "Corriere di Viterbo",
-          "url": "https://www.corrierediviterbo.it/attualita/raccolta-rifiuti-a-viterbo-tremano-i-precari/"
-        }
-      ]
-    },
-    {
-      "title": "Ventimiglia: vertenza sindacale sulle pulizie ferroviarie",
-      "company": "Coopservice",
-      "date": "2026-12-15",
-      "category": "Ultimi 7 giorni · Relazioni sindacali",
-      "summary": "Filt CGIL e UILTrasporti, secondo la stampa locale del 15 dicembre, contestano l'organizzazione dei turni, la fruizione delle pause e l'adeguatezza dei locali del personale addetto alle pulizie ferroviarie. Non è stata acquisita una replica aziendale né un accertamento delle autorità.",
-      "relevance": "Monitorare confronto sindacale, conformità contrattuale e condizioni logistiche degli appalti ferroviari.",
-      "sources": [
-        {
-          "name": "Riviera Time",
-          "url": "https://www.rivieratime.news/pulizie-dei-treni-a-ventimiglia-lavoratori-contro-coopservice-nessuna-tutela/"
-        },
-        {
-          "name": "Imperia Netweek",
-          "url": "https://imperianetweek.it/ventimiglia/coopservice-irregolarita-e-disagi-per-i-lavoratori-a-ventimiglia/"
-        }
-      ]
-    },
-    {
-      "title": "Porto Mantovano: gara rifiuti in fase finale, contratto in scadenza",
-      "company": "Mantova Ambiente / Comune di Porto Mantovano",
-      "date": "2026-12-18",
-      "category": "Ultimi 7 giorni · Igiene ambientale e cambio appalto",
-      "summary": "Mantovauno riferisce il 18 dicembre che il contratto con Mantova Ambiente scade il 31 dicembre. Il Comune comunica che la gara per la concessione di otto anni è in fase finale. Secondo consiglieri di opposizione sarebbe stata chiesta una proroga di due mesi, non verificata con un atto ufficiale. Importo e aggiudicatario non acquisiti.",
-      "relevance": "Monitorare aggiudicazione, continuità del servizio e condizioni del passaggio; previsti nuovi sistemi di raccolta differenziata.",
-      "sources": [
-        {
-          "name": "Mantovauno",
-          "url": "https://mantovauno.it/home-page/raccolta-rifiuti-a-porto-mantovano-il-31-scade-il-contratto-servizio-non-ancora-affidato/"
-        }
-      ]
-    },
-    {
-      "title": "Consip: accordo quadro nazionale per la pulizia degli immobili",
-      "company": "Consip",
-      "date": "2026-12-03",
-      "category": "Approfondimento ultimi 30 giorni · Gara pubblica",
-      "summary": "Bando ID 2981 pubblicato il 3 dicembre, articolato in 12 lotti per complessivi 885 milioni di euro di importo bandito. Termine chiarimenti 18 dicembre, offerte entro il 19 gennaio 2027 alle 16. Nessuna aggiudicazione rilevata.",
-      "relevance": "Opportunità competitiva nazionale; Toscana-Marche-Umbria 90 milioni, Lazio 115 milioni, Abruzzo-Molise 30 milioni di importo bandito.",
-      "sources": [
-        {
-          "name": "Consip",
-          "url": "https://www.consip.it/bandi/accordo-quadro-servizi-di-pulizia-immobili-id-2981"
+          "name": "Cronaca di Viterbo",
+          "url": "https://cronacadiviterbo.it/vecchio-appalto-dei-rifiuti-il-comune-deve-21-milioni-a-gesenu-debito-riconosciuto-ricorso-in-cassazione"
         }
       ]
     }

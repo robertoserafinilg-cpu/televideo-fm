@@ -1,63 +1,17 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
-      "title": "Viterbo: riconosciuto debito fuori bilancio verso Gesenu per 2,14 milioni",
-      "company": "Gesenu / Comune di Viterbo / CNS",
-      "date": "2026-12-19",
-      "category": "Ultimi 7 giorni · Contenzioso e bilancio pubblico",
-      "summary": "Cronaca di Viterbo del 19 dicembre riferisce che con delibera n. 105 del 10 dicembre 2026 il Consiglio comunale ha riconosciuto un debito fuori bilancio di 2.143.489,24 euro verso Gesenu, relativo al precedente appalto del 2012 affidato a Gesenu e CNS. Gli interessi sono da quantificare separatamente; secondo la testata il Comune ha presentato ricorso in Cassazione. Atto originale non acquisito.",
-      "relevance": "Dossier distinto dal subentro SEA–ISEDA; rilevante per il rischio di contenzioso e la gestione finanziaria degli appalti ambientali. Nessun credito attribuito a COSP.",
+      "title": "Castellammare e Torre Annunziata: sospeso il sit-in sull'appalto unico dei rifiuti",
+      "company": "SAD 2 ATO Napoli 3 / Prima Vera",
+      "date": "2026-12-20",
+      "category": "Ultime 24 ore · Relazioni industriali e assetto gestionale",
+      "summary": "StabiaChannel del 20 dicembre, ore 9:20, riferisce la sospensione del presidio previsto il 21 dicembre dopo la disponibilità al confronto delle commissioni straordinarie dei due comuni. La vertenza riguarda circa 200 addetti e la possibile gestione pubblica attraverso Prima Vera. Non risulta una decisione definitiva sul modello gestionale.",
+      "relevance": "Possibile modifica del mercato contendibile dei servizi ambientali locali e attenzione alla continuità occupazionale.",
       "sources": [
         {
-          "name": "Cronaca di Viterbo",
-          "url": "https://cronacadiviterbo.it/vecchio-appalto-dei-rifiuti-il-comune-deve-21-milioni-a-gesenu-debito-riconosciuto-ricorso-in-cassazione"
-        }
-      ]
-    },
-    {
-      "title": "Gallicano nel Lazio: affidato a R.I.D.A. Ambiente il trattamento dei rifiuti indifferenziati",
-      "company": "R.I.D.A. Ambiente / Comune di Gallicano nel Lazio",
-      "date": "2026-12-15",
-      "category": "Ultimi 7 giorni · Aggiudicazione",
-      "summary": "La piattaforma della centrale di committenza indica aggiudicazione definitiva per 215.000 euro, relativa al recupero e smaltimento dei rifiuti indifferenziati per il 2027. Determina del 15 dicembre 2026; procedura pubblicata l’11 dicembre. CIG BE48D5B43A.",
-      "relevance": "Affidamento locale rilevante per la presenza commerciale degli operatori del trattamento rifiuti nel Lazio.",
-      "sources": [
-        {
-          "name": "CUC Castelli della Sapienza – Tuttogare",
-          "url": "https://cuccastellidellasapienza.tuttogare.it/gare/dettaglio.php?codice=403"
-        }
-      ]
-    },
-    {
-      "title": "Taranto: Ecologica annuncia il pagamento delle tredicesime, revocato lo sciopero",
-      "company": "Ecologica S.p.A.",
-      "date": "2026-12-19",
-      "category": "Ultime 24 ore · Relazioni industriali",
-      "summary": "Secondo ANSA (19 dicembre, ore 18:18) e TarantoSera (20 dicembre), dopo la nota aziendale del 19 dicembre sull'impegno a corrispondere la tredicesima a tutti i dipendenti, Filcams, Fisascat, Uiltrasporti e Usb hanno revocato lo sciopero del 21 dicembre. Restano aperti i crediti verso Acciaierie d’Italia. Non verificato l'effettivo accredito.",
-      "relevance": "Rischio di liquidità e continuità salariale negli appalti industriali.",
-      "sources": [
-        {
-          "name": "ANSA",
-          "url": "https://videoembed.ansa.it/puglia/notizie/2026/12/19/ex-ilva-tredicesime-pagate-revocato-lo-sciopero-alla-ecologica_76cda37f-1772-4837-8c5f-8d938071e4c7.html"
-        },
-        {
-          "name": "TarantoSera",
-          "url": "https://tarantosera.it/2026/12/20/ex-ilva-tredicesime-pagate-revocato-lo-sciopero-alla-ecologica/"
-        }
-      ]
-    },
-    {
-      "title": "Bologna: vertenza nelle pulizie aeroportuali dopo il subentro di La Lucente",
-      "company": "La Lucente",
-      "date": "2026-12-16",
-      "category": "Ultimi 7 giorni · Cambio appalto e relazioni industriali",
-      "summary": "Il Resto del Carlino del 16 dicembre riferisce di uno sciopero proclamato nelle pulizie dell'aeroporto Marconi. Filcams denuncia riduzioni retributive, criticità sui riposi e sulla sicurezza dopo il subentro di maggio. La Lucente dichiara disponibilità al confronto. Le contestazioni non costituiscono accertamenti.",
-      "relevance": "Attenzione alla sostenibilità delle condizioni di lavoro dopo i cambi appalto e al ruolo del committente.",
-      "sources": [
-        {
-          "name": "Il Resto del Carlino",
-          "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/aeroporto-oggi-lo-sciopero-del-2ec76098"
+          "name": "StabiaChannel",
+          "url": "https://www.stabiachannel.it/PoliticaLavoro/rifiuti-sospeso-il-sit-in-a-castellammare-e-torre-annunziata-si-apre-il-confronto-sullappalto-unico/117967"
         }
       ]
     }

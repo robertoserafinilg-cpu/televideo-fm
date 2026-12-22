@@ -1,59 +1,39 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
-      "title": "Viterbo, richiesta di verifiche finanziarie e coinvolgimento della Prefettura prima del subentro",
-      "company": "Cosp Tecno Service / Gesenu / SEA / ISEDA",
-      "date": "2026-12-21",
-      "category": "Ultime 24 ore · Appalti e verifiche istituzionali",
-      "summary": "Etruria News pubblica il 21 dicembre una dichiarazione della consigliera comunale Lina Delle Monache, che chiede al Comune verifiche sulla situazione tributaria e finanziaria delle imprese subentranti e il coinvolgimento della Prefettura. I dati contabili citati dalla consigliera non sono stati verificati direttamente; non risulta documentata una nuova decisione amministrativa.",
-      "relevance": "Da monitorare le verifiche dei requisiti, la continuità del servizio e le garanzie occupazionali. La richiesta politica non equivale a un accertamento di irregolarità né a una sospensione del subentro.",
+      "title": "ATER Umbria: indagine di mercato per pulizie delle sedi di Terni e Perugia",
+      "company": "ATER Umbria",
+      "date": "2026-12-22",
+      "category": "Ultime 24 ore · Pulizie · Indagine di mercato",
+      "summary": "Avviso ufficiale per procedura negoziata: CIG BE6C162772 e BE6C163845. Manifestazioni di interesse entro il 14 gennaio 2027 alle 12. Valori indicativi da fonte secondaria: 76.802 e 114.890 euro; durata e base d'asta da verificare.",
+      "relevance": "Opportunità commerciale territoriale, non aggiudicazione.",
       "sources": [
         {
-          "name": "Etruria News",
-          "url": "https://etrurianews.it/2026/12/21/rifiuti-a-viterbo-delle-monache-dai-bilanci-emerge-una-cartella-esattoriale-da-oltre-19-milioni-di-euro-intervenga-il-prefetto/"
+          "name": "ATER Umbria",
+          "url": "https://www.ater.umbria.it/index.php/home/ater/amm-ne-trasparente/bandi-di-gara-e-contratti/singole-procedure-di-affidamento/1499-avviso-di-indagine-di-mercato-servizio-di-pulizia-degli-uffici-sedi-ater.html"
+        },
+        {
+          "name": "Polyfacto",
+          "url": "https://tender.polyfacto.com/gare/22599398-lotto-1-relativo-alla-sede-di-terni"
         }
       ]
     },
     {
-      "title": "Viterbo: incontro Comune–SEA/ISEDA annunciato per il 21 dicembre",
-      "company": "Cosp Tecno Service / Gesenu / SEA / ISEDA",
-      "date": "2026-12-20",
-      "category": "Ultimi 7 giorni · Cambio appalto",
-      "summary": "Il Corriere di Viterbo del 20 dicembre annuncia un incontro tra amministrazione e imprese subentranti per il 21 dicembre. L'appalto vale oltre 76 milioni di euro in sei anni, rinnovo incluso. Non è stato reperito un verbale che confermi lo svolgimento o l'esito dell'incontro.",
-      "relevance": "Da verificare passaggio del personale, disponibilità dei mezzi e continuità del servizio.",
+      "title": "Frascati: gara per trattamento e recupero del secco residuo",
+      "company": "Comune di Frascati / Città metropolitana di Roma Capitale",
+      "date": "2026-12-22",
+      "category": "Ultime 24 ore · Igiene ambientale · Gara",
+      "summary": "Procedura BE6636CD73 pubblicata il 22 dicembre, importo a base asta indicato sul portale ufficiale 3.107.409,50 euro. Scadenza 28 gennaio 2027 ore 9. Durata indicata da fonte secondaria: tre anni con opzione di rinnovo di 18 mesi.",
+      "relevance": "Opportunità per operatori del trattamento e recupero dei rifiuti urbani; non aggiudicazione.",
       "sources": [
         {
-          "name": "Corriere di Viterbo",
-          "url": "https://www.corrierediviterbo.it/politica/rifiuti-pacco-esplosivo-di-natale/"
-        }
-      ]
-    },
-    {
-      "title": "Castellammare e Torre Annunziata: sospeso il sit-in sull'appalto unico dei rifiuti",
-      "company": "SAD 2 ATO Napoli 3 / Prima Vera",
-      "date": "2026-12-20",
-      "category": "Ultime 24 ore · Relazioni industriali e assetto gestionale",
-      "summary": "StabiaChannel del 20 dicembre, ore 9:20, riferisce la sospensione del presidio previsto il 21 dicembre dopo la disponibilità al confronto delle commissioni straordinarie dei due comuni. La vertenza riguarda circa 200 addetti e la possibile gestione pubblica attraverso Prima Vera. Non risulta una decisione definitiva sul modello gestionale.",
-      "relevance": "Possibile modifica del mercato contendibile dei servizi ambientali locali e attenzione alla continuità occupazionale.",
-      "sources": [
+          "name": "Città metropolitana di Roma Capitale",
+          "url": "https://portalegare.cittametropolitanaroma.it/portalegare/index.php/bandi?RicQ=YES&VisQ=SI&bando=662789&getdettaglio=yes&scadenzaBando=2027-01-28T09%3A00%3A00&tipoDoc=BANDO_GARA_PORTALE&tipobando=Bando&xslt=XSLT_BANDO_GARA_PORTALE"
+        },
         {
-          "name": "StabiaChannel",
-          "url": "https://www.stabiachannel.it/PoliticaLavoro/rifiuti-sospeso-il-sit-in-a-castellammare-e-torre-annunziata-si-apre-il-confronto-sullappalto-unico/117967"
-        }
-      ]
-    },
-    {
-      "title": "Savona: Tecnolog si aggiudica Grattacaso in liquidazione giudiziale",
-      "company": "Tecnolog / Grattacaso",
-      "date": "2026-12-19",
-      "category": "Ultimi 7 giorni · Acquisizioni e occupazione",
-      "summary": "La Stampa del 19 dicembre riferisce l'aggiudicazione all'asta per 80.000 euro e la prospettiva di trasferimento di circa 150 lavoratori. Previsto un confronto sindacale prima di Natale; restano da gestire gli arretrati salariali.",
-      "relevance": "Possibile consolidamento nel mercato delle pulizie industriali e continuità degli appalti attivi; da verificare il perfezionamento del trasferimento.",
-      "sources": [
-        {
-          "name": "La Stampa",
-          "url": "https://www.lastampa.it/savona/2026/12/19/news/grattacaso_venduta_tecnolog_assumera_tutti_i_150_lavoratori-15831943/"
+          "name": "TED",
+          "url": "https://ted.europa.eu/udl?uri=TED:NOTICE:892998-2026:TEXT:IT:HTML"
         }
       ]
     }

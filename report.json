@@ -1,39 +1,31 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
-      "title": "ATER Umbria: indagine di mercato per pulizie delle sedi di Terni e Perugia",
-      "company": "ATER Umbria",
+      "title": "ARIA Lombardia: gara per pulizie di immobili di enti non sanitari",
+      "company": "ARIA S.p.A.",
       "date": "2026-12-22",
-      "category": "Ultime 24 ore · Pulizie · Indagine di mercato",
-      "summary": "Avviso ufficiale per procedura negoziata: CIG BE6C162772 e BE6C163845. Manifestazioni di interesse entro il 14 gennaio 2027 alle 12. Valori indicativi da fonte secondaria: 76.802 e 114.890 euro; durata e base d'asta da verificare.",
-      "relevance": "Opportunità commerciale territoriale, non aggiudicazione.",
+      "category": "Ultime 24 ore · Pulizie · Gara",
+      "summary": "Procedura aperta monolotto ARIA_2026_025, CIG BE5FA6D834, valore economico indicato 4.958.207,84 euro. Ricezione offerte dal 22 dicembre 2026 al 22 febbraio 2027 ore 12. Previsti requisiti ambientali e clausola sociale. Durata da verificare.",
+      "relevance": "Opportunità commerciale per operatori delle pulizie civili; non aggiudicazione.",
       "sources": [
         {
-          "name": "ATER Umbria",
-          "url": "https://www.ater.umbria.it/index.php/home/ater/amm-ne-trasparente/bandi-di-gara-e-contratti/singole-procedure-di-affidamento/1499-avviso-di-indagine-di-mercato-servizio-di-pulizia-degli-uffici-sedi-ater.html"
-        },
-        {
-          "name": "Polyfacto",
-          "url": "https://tender.polyfacto.com/gare/22599398-lotto-1-relativo-alla-sede-di-terni"
+          "name": "Sintel – ARIA",
+          "url": "https://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=228516382"
         }
       ]
     },
     {
-      "title": "Frascati: gara per trattamento e recupero del secco residuo",
-      "company": "Comune di Frascati / Città metropolitana di Roma Capitale",
-      "date": "2026-12-22",
-      "category": "Ultime 24 ore · Igiene ambientale · Gara",
-      "summary": "Procedura BE6636CD73 pubblicata il 22 dicembre, importo a base asta indicato sul portale ufficiale 3.107.409,50 euro. Scadenza 28 gennaio 2027 ore 9. Durata indicata da fonte secondaria: tre anni con opzione di rinnovo di 18 mesi.",
-      "relevance": "Opportunità per operatori del trattamento e recupero dei rifiuti urbani; non aggiudicazione.",
+      "title": "CRA Vignolese: procedura per servizi di pulizia del primo trimestre 2027",
+      "company": "CRA Vignolese",
+      "date": "2026-12-18",
+      "category": "Ultimi 7 giorni · Pulizie sociosanitarie · Affidamento diretto",
+      "summary": "Procedura pubblicata su SATER il 18 dicembre, aggiornata il 21 dicembre. Importo 78.000 euro, periodo 1 gennaio–31 marzo 2027, CIG BE63698F27. Termine offerte 22 dicembre ore 16; esito non documentato.",
+      "relevance": "Affidamento di breve durata da monitorare per eventuali successive procedure.",
       "sources": [
         {
-          "name": "Città metropolitana di Roma Capitale",
-          "url": "https://portalegare.cittametropolitanaroma.it/portalegare/index.php/bandi?RicQ=YES&VisQ=SI&bando=662789&getdettaglio=yes&scadenzaBando=2027-01-28T09%3A00%3A00&tipoDoc=BANDO_GARA_PORTALE&tipobando=Bando&xslt=XSLT_BANDO_GARA_PORTALE"
-        },
-        {
-          "name": "TED",
-          "url": "https://ted.europa.eu/udl?uri=TED:NOTICE:892998-2026:TEXT:IT:HTML"
+          "name": "Intercent-ER",
+          "url": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE%4019553601"
         }
       ]
     }

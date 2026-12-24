@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
-      "title": "ARIA Lombardia: gara per pulizie di immobili di enti non sanitari",
-      "company": "ARIA S.p.A.",
-      "date": "2026-12-22",
-      "category": "Ultime 24 ore · Pulizie · Gara",
-      "summary": "Procedura aperta monolotto ARIA_2026_025, CIG BE5FA6D834, valore economico indicato 4.958.207,84 euro. Ricezione offerte dal 22 dicembre 2026 al 22 febbraio 2027 ore 12. Previsti requisiti ambientali e clausola sociale. Durata da verificare.",
-      "relevance": "Opportunità commerciale per operatori delle pulizie civili; non aggiudicazione.",
+      "title": "Viterbo: prospettato rinvio del subentro SEA–ISEDA alla primavera",
+      "company": "Cosp Tecno Service / Gesenu / Viterbo Ambiente / SEA–ISEDA",
+      "date": "2026-12-24",
+      "category": "Ultime 24 ore · Igiene ambientale · Cambio appalto",
+      "summary": "Tusciaweb riferisce il 24 dicembre un possibile rinvio di almeno tre mesi e un contratto ponte dal 1 gennaio 2027 per la continuità del servizio e la tutela di 134 lavoratori. Incontri separati con imprese e sindacati il 21 e 22 dicembre; possibile rinnovo di circa 15 contratti a termine. Non acquisito il provvedimento comunale definitivo; data del subentro non formalizzata.",
+      "relevance": "Sviluppo sostanziale rispetto alla scadenza precedentemente riportata del 31 dicembre. Da verificare durata, condizioni del ponte e clausola sociale.",
       "sources": [
         {
-          "name": "Sintel – ARIA",
-          "url": "https://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=228516382"
+          "name": "Tusciaweb",
+          "url": "https://www.tusciaweb.eu/2026/12/rifiuti-slitta-primavera-passaggio-viterbo-ambiente-sea-iseda/"
         }
       ]
     },
     {
-      "title": "CRA Vignolese: procedura per servizi di pulizia del primo trimestre 2027",
-      "company": "CRA Vignolese",
-      "date": "2026-12-18",
-      "category": "Ultimi 7 giorni · Pulizie sociosanitarie · Affidamento diretto",
-      "summary": "Procedura pubblicata su SATER il 18 dicembre, aggiornata il 21 dicembre. Importo 78.000 euro, periodo 1 gennaio–31 marzo 2027, CIG BE63698F27. Termine offerte 22 dicembre ore 16; esito non documentato.",
-      "relevance": "Affidamento di breve durata da monitorare per eventuali successive procedure.",
+      "title": "Venezia: gara per pulizie, sanificazione, facchinaggio e derattizzazione",
+      "company": "Città metropolitana di Venezia",
+      "date": "2026-12-22",
+      "category": "Ultimi 7 giorni · Multiservizi · Gara",
+      "summary": "Avviso ANAC del 22 dicembre, CIG BE60CD048C, procedura aperta, valore stimato comprensivo di opzioni 1.461.332,72 euro. Scadenza 22 gennaio 2027. Durata non verificata.",
+      "relevance": "Opportunità commerciale per operatori multiservizi; non aggiudicazione.",
       "sources": [
         {
-          "name": "Intercent-ER",
-          "url": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE%4019553601"
+          "name": "ANAC",
+          "url": "https://pubblicitalegale.anticorruzione.it/bandi/d01bdb92-2843-4265-8ffa-52da6950b9a9"
         }
       ]
     }

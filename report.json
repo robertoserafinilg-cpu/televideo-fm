@@ -1,45 +1,17 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "items": [
     {
-      "title": "Viterbo: prospettato rinvio del subentro SEA–ISEDA alla primavera",
-      "company": "Cosp Tecno Service / Gesenu / Viterbo Ambiente / SEA–ISEDA",
+      "title": "Matera e Policoro: FIALS chiede garanzie per l'appalto Euro&Promos",
+      "company": "Euro&Promos",
       "date": "2026-12-24",
-      "category": "Ultime 24 ore · Igiene ambientale · Cambio appalto",
-      "summary": "Tusciaweb riferisce il 24 dicembre un possibile rinvio di almeno tre mesi e un contratto ponte dal 1 gennaio 2027 per la continuità del servizio e la tutela di 134 lavoratori. Incontri separati con imprese e sindacati il 21 e 22 dicembre; possibile rinnovo di circa 15 contratti a termine. Non acquisito il provvedimento comunale definitivo; data del subentro non formalizzata.",
-      "relevance": "Sviluppo sostanziale rispetto alla scadenza precedentemente riportata del 31 dicembre. Da verificare durata, condizioni del ponte e clausola sociale.",
+      "category": "Ultimi 7 giorni · Logistica sanitaria · Relazioni sindacali",
+      "summary": "Secondo la nota FIALS Matera riportata da Pisticci.com il 24 dicembre, l'appalto di ausiliariato e trasporto pazienti negli ospedali di Matera e Policoro interessa circa 40 addetti e scade il 14 marzo 2027. Il sindacato chiede una proroga fino al 31 dicembre 2027 e un confronto urgente con Regione e ASM. Non risulta acquisito un provvedimento di proroga; importo non verificato.",
+      "relevance": "Possibile opportunità di rinnovo o nuova gara nella logistica sanitaria; da monitorare continuità occupazionale e decisioni della stazione appaltante.",
       "sources": [
         {
-          "name": "Tusciaweb",
-          "url": "https://www.tusciaweb.eu/2026/12/rifiuti-slitta-primavera-passaggio-viterbo-ambiente-sea-iseda/"
-        }
-      ]
-    },
-    {
-      "title": "Venezia: gara per pulizie, sanificazione, facchinaggio e derattizzazione",
-      "company": "Città metropolitana di Venezia",
-      "date": "2026-12-22",
-      "category": "Ultimi 7 giorni · Multiservizi · Gara",
-      "summary": "Avviso ANAC del 22 dicembre, CIG BE60CD048C, procedura aperta, valore stimato comprensivo di opzioni 1.461.332,72 euro. Scadenza 22 gennaio 2027. Durata non verificata.",
-      "relevance": "Opportunità commerciale per operatori multiservizi; non aggiudicazione.",
-      "sources": [
-        {
-          "name": "ANAC",
-          "url": "https://pubblicitalegale.anticorruzione.it/bandi/d01bdb92-2843-4265-8ffa-52da6950b9a9"
-        }
-      ]
-    },
-    {
-      "title": "Consip ID 2981: pubblicata la prima tranche di chiarimenti",
-      "company": "Consip",
-      "date": "2026-12-23",
-      "category": "Ultimi 7 giorni · Aggiornamento documentale",
-      "summary": "Consip ha pubblicato il 23 dicembre i chiarimenti per l'accordo quadro pulizie immobili, 12 lotti, importo bandito 885 milioni di euro e massimo stimato 1.410,1 milioni. Offerte entro il 19 gennaio 2027 alle 16.",
-      "relevance": "Aggiornamento rilevante per la preparazione delle offerte; non nuova gara né aggiudicazione.",
-      "sources": [
-        {
-          "name": "Consip",
-          "url": "https://www.consip.it/bandi/accordo-quadro-servizi-di-pulizia-immobili-id-2981"
+          "name": "Pisticci.com – nota FIALS Matera",
+          "url": "https://www.pisticci.com/index.php/interventi-e-appuntamenti/item/16072-fials-matera-chiede-chiarezza-sul-futuro-appalto-euro-promos-un-incontro-urgente-con-l-assessore-latronico-e-l-audizione-in-iv-commissione.html"
         }
       ]
     }

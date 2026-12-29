@@ -1,35 +1,21 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-29",
   "items": [
     {
-      "title": "Matera e Policoro: FIALS chiede garanzie per l'appalto Euro&Promos",
-      "company": "Euro&Promos",
-      "date": "2026-12-24",
-      "category": "Ultimi 7 giorni · Logistica sanitaria · Relazioni sindacali",
-      "summary": "Secondo la nota FIALS Matera riportata da Pisticci.com il 24 dicembre, l'appalto di ausiliariato e trasporto pazienti negli ospedali di Matera e Policoro interessa circa 40 addetti e scade il 14 marzo 2027. Il sindacato chiede una proroga fino al 31 dicembre 2027 e un confronto urgente con Regione e ASM. Non risulta acquisito un provvedimento di proroga; importo non verificato.",
-      "relevance": "Possibile opportunità di rinnovo o nuova gara nella logistica sanitaria; da monitorare continuità occupazionale e decisioni della stazione appaltante.",
+      "title": "Liguria: proclamato sciopero delle pulizie sanitarie per l'8 gennaio",
+      "company": "Coopservice / Gruppo Consoli",
+      "date": "2026-12-22",
+      "category": "Ultimi 7 giorni · Relazioni sindacali · Recupero pubblicazione",
+      "summary": "Il comunicato CGIL Liguria del 22 dicembre riferisce il mancato accordo in Prefettura tra sindacati, imprese, ATS e Regione e la proclamazione dello sciopero dell'8 gennaio 2027. Le contestazioni sulla riduzione delle ore e sui rischi per la qualità del servizio sono attribuite alle organizzazioni sindacali. Importi non verificati. Notizia già segnalata in chat il 29 dicembre.",
+      "relevance": "Monitorare sostenibilità dei monte ore e sviluppi del confronto sindacale negli appalti sanitari.",
       "sources": [
         {
-          "name": "Pisticci.com – nota FIALS Matera",
-          "url": "https://www.pisticci.com/index.php/interventi-e-appuntamenti/item/16072-fials-matera-chiede-chiarezza-sul-futuro-appalto-euro-promos-un-incontro-urgente-con-l-assessore-latronico-e-l-audizione-in-iv-commissione.html"
-        }
-      ]
-    },
-    {
-      "title": "Aci Catena: il CGA conferma l'aggiudicazione a General Montaggi e LVM",
-      "company": "General Montaggi / LVM",
-      "date": "2026-12-16",
-      "category": "Ultimi 7 giorni (pubblicazione 24 dicembre) · Igiene urbana · Contenzioso",
-      "summary": "Secondo WLTV e Sicilia24ore del 24 dicembre, il CGA siciliano ha riformato il 16 dicembre la decisione del TAR relativa alla gara di igiene urbana di Aci Catena, con base d'asta superiore a 1,5 milioni di euro. Le fonti riferiscono che è stata confermata l'esclusione del primo raggruppamento per mancata presentazione della stima delle migliorie. La procedura originaria riguardava il 2025; non si tratta di un nuovo affidamento per il 2027. Testo integrale della nuova sentenza non acquisito.",
-      "relevance": "Rilevanza per la predisposizione delle offerte economiche e la valorizzazione delle migliorie negli appalti ad alta intensità di manodopera.",
-      "sources": [
-        {
-          "name": "WLTV",
-          "url": "https://www.wltv.it/igiene-urbana-ad-aci-catena-il-cga-conferma-lappalto-a-general-montaggi-e-lvm/"
+          "name": "CGIL Liguria",
+          "url": "https://www.liguria.cgil.it/notizie/sanita-e-appalti-nessuna-intesa-in-prefettura-proclamato-lo-sciopero-per-l8-gennaio-i-sindacati-lanciano-lallarme-su-stipendi-poveri-e-rischio-infezioni-negli-ospedali.html"
         },
         {
-          "name": "Sicilia24ore",
-          "url": "https://www.sicilia24h.it/appalto-rifiuti-ad-aci-catena-il-c-g-a-accoglie-lappello-della-general-montaggi-capogruppo-del-raggruppamento-temporaneo-di-imprese-con-la-lvm-s-r-l-di-san-biagio-platani/"
+          "name": "RAI TGR Liguria",
+          "url": "https://www.rainews.it/tgr/liguria/articoli/2026/12/pulizie-negli-ospedali-sciopero-l8-gennaio-contro-i-tagli-al-servizio-aa005c0a-7bc2-43d2-a1eb-d79ca0fad872.html"
         }
       ]
     }

@@ -1,21 +1,25 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
     {
-      "title": "Liguria: proclamato sciopero delle pulizie sanitarie per l'8 gennaio",
-      "company": "Coopservice / Gruppo Consoli",
-      "date": "2026-12-22",
-      "category": "Ultimi 7 giorni · Relazioni sindacali · Recupero pubblicazione",
-      "summary": "Il comunicato CGIL Liguria del 22 dicembre riferisce il mancato accordo in Prefettura tra sindacati, imprese, ATS e Regione e la proclamazione dello sciopero dell'8 gennaio 2027. Le contestazioni sulla riduzione delle ore e sui rischi per la qualità del servizio sono attribuite alle organizzazioni sindacali. Importi non verificati. Notizia già segnalata in chat il 29 dicembre.",
-      "relevance": "Monitorare sostenibilità dei monte ore e sviluppi del confronto sindacale negli appalti sanitari.",
+      "title": "Coopservice e Battistolli: acquisizione delle società operative della vigilanza da parte della nuova holding",
+      "company": "Coopservice / Gruppo Battistolli",
+      "date": "2026-12-30",
+      "category": "Ultime 24 ore · M&A e governance",
+      "summary": "Il comunicato aziendale del 30 dicembre annuncia che Battistolli Coopservice Srl ha acquisito il 100% di Istituto di Vigilanza Coopservice, Rangers e BSI. Il perimetro aggregato conta circa 9.000 collaboratori e 450 milioni di euro di fatturato. Sede principale a Vicenza, presidente Roberto Olivi, vicepresidente Luigi Battistolli e consiglio paritetico. Ulteriori passaggi tecnici di integrazione sono previsti nei prossimi mesi. Prezzo dell'operazione non comunicato nelle fonti consultate.",
+      "relevance": "Consolidamento della vigilanza privata e dei servizi fiduciari; potenziale rafforzamento delle offerte integrate di facility management, da verificare nei futuri appalti.",
       "sources": [
         {
-          "name": "CGIL Liguria",
-          "url": "https://www.liguria.cgil.it/notizie/sanita-e-appalti-nessuna-intesa-in-prefettura-proclamato-lo-sciopero-per-l8-gennaio-i-sindacati-lanciano-lallarme-su-stipendi-poveri-e-rischio-infezioni-negli-ospedali.html"
+          "name": "Istituto di Vigilanza Coopservice",
+          "url": "https://www.vigilanzacoopservice.it/battistolli-coopservice-nuova-societa/"
         },
         {
-          "name": "RAI TGR Liguria",
-          "url": "https://www.rainews.it/tgr/liguria/articoli/2026/12/pulizie-negli-ospedali-sciopero-l8-gennaio-contro-i-tagli-al-servizio-aa005c0a-7bc2-43d2-a1eb-d79ca0fad872.html"
+          "name": "Reggionline",
+          "url": "https://www.reggionline.com/vigilanza-privata-arriva-colosso-battistolli-coopservice/"
+        },
+        {
+          "name": "Vigilanza Privata Online",
+          "url": "https://www.vigilanzaprivataonline.com/primapagina/vigilanza-privata-arriva-il-colosso-battistolli-coopservice-e-ora-1248.html"
         }
       ]
     }

@@ -1,59 +1,21 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "items": [
     {
-      "title": "Santa Maria Capua Vetere: aggiudicato il servizio rifiuti a WM Magenta",
-      "company": "WM Magenta S.r.l.",
-      "date": "2026-12-31",
-      "category": "Ultime 24 ore · Aggiudicazione",
-      "summary": "Il Comune ha pubblicato il 31 dicembre l'esito della determina 979 del 29 dicembre 2026: 12.740.661,23 euro oltre IVA per 36 mesi, con opzione di ulteriori 24 mesi. Ribasso 15,1%; quattro offerte.",
-      "relevance": "Affidamento significativo nel mercato campano dell'igiene urbana; da monitorare avvio e continuità occupazionale.",
+      "title": "Trapani: indirizzi per la proroga di Formula Ambiente fino al 30 giugno",
+      "company": "Formula Ambiente",
+      "date": "2027-01-02",
+      "category": "Ultime 24 ore · Proroga tecnica e occupazione",
+      "summary": "Secondo TrapaniOggi e La Tr3, la Giunta di Trapani con delibera 627 del 31 dicembre 2026 ha approvato gli indirizzi per proseguire il servizio fino al 30 giugno 2027, in attesa della gara europea della SRR Trapani Provincia Nord. Le fonti riferiscono la salvaguardia di 17 posti e il ripristino di servizi accessori. L'assessore stima economie di circa 470.000 euro da reinvestire nei servizi; non è il valore della proroga. Atto integrale e importo contrattuale non acquisiti.",
+      "relevance": "Continuità occupazionale e commerciale del gestore uscente; da monitorare la nuova gara e la rimodulazione delle prestazioni.",
       "sources": [
         {
-          "name": "Comune di Santa Maria Capua Vetere",
-          "url": "https://www.comune.santa-maria-capua-vetere.ce.it/it/news/130722/avviso-di-appalto-aggiudicato-servizio-di-raccolta-e-trasporto-dei-rifiuti-urbani"
-        }
-      ]
-    },
-    {
-      "title": "Fermo: sindacati contestano la rimodulazione dei servizi ospedalieri",
-      "company": "AST Fermo / appaltatori",
-      "date": "2026-12-31",
-      "category": "Ultime 24 ore · Relazioni industriali",
-      "summary": "Il Resto del Carlino riferisce una nuova presa di posizione sindacale dopo l'incontro del 21 dicembre sui servizi di pulizia, lavanderia e guardaroba. L'AST aveva motivato la rimodulazione con minori esigenze operative, entro il 20% del contratto. I sindacati giudicano insufficienti le risposte.",
-      "relevance": "Rischio di tensioni occupazionali nelle rimodulazioni degli appalti sanitari.",
-      "sources": [
+          "name": "TrapaniOggi",
+          "url": "https://trapanioggi.it/igiene-urbana-a-trapani-proroga-dellappalto-fino-al-30-giugno-2027-salvi-17-posti-di-lavoro-e-ripristinati-i-servizi/"
+        },
         {
-          "name": "Il Resto del Carlino",
-          "url": "https://www.ilrestodelcarlino.it/fermo/cronaca/ma-gli-organici-restano-allosso-2b49d589"
-        }
-      ]
-    },
-    {
-      "title": "Frattamaggiore: stato di agitazione nell'appalto pulizie comunali",
-      "company": "Selda Service S.r.l.",
-      "date": "2026-12-29",
-      "category": "Ultimi 7 giorni · Vertenza sindacale",
-      "summary": "Secondo Il Desk, Cobas ha proclamato lo stato di agitazione per 11 addetti dopo la comunicazione del 29 dicembre sulla cessazione di 242,48 ore aggiuntive mensili dal 1 gennaio 2027, con ritorno a 716,06 ore mensili.",
-      "relevance": "Impatto delle riduzioni del monte ore sulla sostenibilità occupazionale.",
-      "sources": [
-        {
-          "name": "Il Desk",
-          "url": "https://www.ildesk.it/attualita/frattamaggiore-allarme-per-11-lavoratori-delle-pulizie-stipendi-a-rischio-sotto-i-500-euro/"
-        }
-      ]
-    },
-    {
-      "title": "Sortino: aggiudicazione settennale dei servizi ambientali a Progitec",
-      "company": "Progitec S.r.l.",
-      "date": "2026-12-03",
-      "category": "Ultimi 30 giorni · Approfondimento documentale",
-      "summary": "Determina 1108 del 3 dicembre: aggiudicazione per 5.879.773,84 euro oltre IVA, inclusi oneri di sicurezza, ribasso 6,6%, durata sette anni.",
-      "relevance": "Consolidamento della presenza degli operatori locali in Sicilia.",
-      "sources": [
-        {
-          "name": "Regione Siciliana – determina 1108",
-          "url": "https://appalti.regionesiciliana.lavoripubblici.sicilia.it/allegati/open.php?codice=82075&filename=ZGV0ZXJtaW5hLW4uLTExMDgtZGVsLTAzLTEyLTIwMjYtYWdnaXVkaWNhemlvbmUtZ2FyYS1yaWZpdXRpLXNvcnRpbm8tMS0xLXNpZ25lZC0xLnBkZg%3D%3D&general_connection=1&sourceID=3476&sourceType=Z2FyZS1wdWJsaWM%3D#page=4"
+          "name": "La Tr3",
+          "url": "https://latr3.it/2027/01/02/trapani-prorogato-fino-al-30-giugno-lappalto-per-ligiene-urbana-salvi-17-posti-di-lavoro-e-tornano-i-servizi-di-decoro/"
         }
       ]
     }
